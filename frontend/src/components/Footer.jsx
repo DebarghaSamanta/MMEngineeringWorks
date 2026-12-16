@@ -1,0 +1,125 @@
+import { Link } from 'react-router-dom';
+
+export default function Footer({ onOpenRFQ }) {
+  return (
+    <footer className="w-full bg-surface-container-low border-t border-outline-variant/40 mt-space-2xl">
+      <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg pt-space-2xl pb-space-xl">
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-12 gap-gutter-lg pb-space-2xl border-b border-outline-variant/30">
+          {/* Col 1: Overview */}
+          <div className="lg:col-span-5 flex flex-col gap-space-md">
+            <div className="flex flex-col">
+              <span className="font-headline-sm text-headline-sm text-primary font-bold uppercase tracking-tight">
+                MM Engineering Works
+              </span>
+              <span className="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider mt-0.5">
+                Metallurgical Precision Since 1990
+              </span>
+            </div>
+            <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Premier Kolkata-based manufacturer and supplier of precision cold-forged industrial fasteners, heavy machine screws, and solid structural rivets engineered to DIN, ISO, and ASTM metallurgical specifications.
+            </p>
+            <div className="flex items-center gap-space-sm font-label-sm text-label-sm text-on-surface-variant">
+              <span className="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+              Registered Supplier to Heavy Engineering &amp; Railways
+            </div>
+          </div>
+
+          {/* Col 2: Quick Navigation */}
+          <div className="lg:col-span-3 flex flex-col gap-space-md">
+            <span className="font-label-lg text-label-lg uppercase tracking-wider text-primary font-bold border-l-2 border-secondary pl-space-sm">
+              Quick Navigation
+            </span>
+            <ul className="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+              <li className="py-0.5">
+                <Link to="/" className="hover:text-primary transition-colors">
+                  Company Overview (Home)
+                </Link>
+              </li>
+              <li className="py-0.5">
+                <Link to="/products" className="hover:text-primary transition-colors">
+                  Product Catalog
+                </Link>
+              </li>
+              {/* <li className="py-0.5">
+                <Link to="/gallery" className="hover:text-primary transition-colors">
+                  Plant &amp; Testing Gallery
+                </Link>
+              </li> */}
+              <li className="py-0.5">
+                <Link to="/about-us" className="hover:text-primary transition-colors">
+                  About MM Engineering
+                </Link>
+              </li>
+              {/* <li className="py-0.5">
+                <Link to="/testimonials" className="hover:text-primary transition-colors">
+                  Client Testimonials
+                </Link>
+              </li> */}
+              <li className="py-0.5">
+                <Link to="/contact-us" className="hover:text-primary transition-colors">
+                  Contact &amp; Works Location
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Col 3: Works & Head Office */}
+          <div className="lg:col-span-4 flex flex-col gap-space-md">
+            <span className="font-label-lg text-label-lg uppercase tracking-wider text-primary font-bold border-l-2 border-secondary pl-space-sm">
+              Works &amp; Head Office
+            </span>
+            <div className="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant">
+              <div className="flex items-start gap-space-xs">
+                <span className="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">factory</span>
+                <span>
+                  Industrial Estate, Howrah &amp; Kolkata Region,<br />
+                  West Bengal 711101, India
+                </span>
+              </div>
+              <div className="flex items-center gap-space-xs">
+                <span className="material-symbols-outlined text-[18px] text-secondary shrink-0">call</span>
+                <span>+91 (033) 2654-XXXX / +91 98300-XXXXX</span>
+              </div>
+              <div className="flex items-center gap-space-xs">
+                <span className="material-symbols-outlined text-[18px] text-secondary shrink-0">mail</span>
+                <span>sales@mmengineeringworks.com</span>
+              </div>
+              <div className="flex items-start gap-space-xs pt-space-xs">
+                <span className="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">schedule</span>
+                <span>
+                  Working Hours:<br />
+                  Mon – Sat: 9:00 AM – 6:30 PM IST
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom Strip */}
+        <div className="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+          <p className="font-body-sm text-body-sm text-on-surface-variant">
+            &copy; 1990–2025 MM Engineering Works. All rights reserved. Precision Fastener Manufacturers.
+          </p>
+          <div className="flex items-center gap-space-lg font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
+            {onOpenRFQ ? (
+              <button onClick={onOpenRFQ} type="button" className="hover:text-primary transition-colors cursor-pointer">
+                Request RFQ
+              </button>
+            ) : (
+              <Link to="/contact-us" className="hover:text-primary transition-colors">
+                Request RFQ
+              </Link>
+            )}
+            <span className="text-outline-variant/60">•</span>
+            <Link to="/contact-us" className="hover:text-primary transition-colors">
+              Kolkata Plant Visit
+            </Link>
+            <span className="text-outline-variant/60">•</span>
+            <span className="text-primary font-medium">Made in India</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
+

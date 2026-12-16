@@ -1,0 +1,144 @@
+import { useState } from 'react';
+import { Link, NavLink, useNavigate } from 'react-router-dom';
+
+export default function Header({ onOpenRFQ }) {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const navigate = useNavigate();
+
+  const navLinks = [
+    { name: 'Home', path: '/' },
+    { name: 'Products', path: '/products' },
+    // { name: 'Gallery', path: '/gallery' },
+    { name: 'About Us', path: '/about-us' },
+    { name: 'Contact Us', path: '/contact-us' },
+  ];
+
+  const handleQuoteClick = (e) => {
+    if (onOpenRFQ) {
+      e.preventDefault();
+      onOpenRFQ();
+    } else {
+      navigate('/contact-us');
+    }
+  };
+
+  return (
+    <header className="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest border-b border-outline-variant/30">
+      {/* Top Meta Bar */}
+      <div className="bg-primary text-on-primary border-b border-primary-container px-margin lg:px-margin-lg">
+        <div className="max-w-[1408px] mx-auto h-9 flex items-center justify-between font-label-sm text-label-sm tracking-wider uppercase">
+          <div className="flex items-center gap-space-md">
+            <span className="flex items-center gap-space-xs">
+              <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">location_on</span>
+              Kolkata, West Bengal, India
+            </span>
+            <span className="hidden md:inline-block text-outline-variant/40">|</span>
+            <span className="hidden md:inline-block text-primary-fixed-dim">
+              Industrial B2B Fastener Manufacturing Since 1990
+            </span>
+          </div>
+          <div className="flex items-center gap-space-lg">
+            <span className="hidden sm:flex items-center gap-space-xs font-label-sm">
+              <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">verified</span>
+              ISO 9001:2015 Registered
+            </span>
+            <span className="text-primary-fixed-dim font-medium">Plant Hours: 09:00 - 18:30 IST</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Main Navigation Bar */}
+      <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg h-20 flex items-center justify-between">
+        <div className="flex items-center gap-space-lg">
+          <Link to="/" className="flex items-center gap-space-md focus:outline-none">
+            <img
+              alt="MM Engineering Works Logo"
+              className="h-8 w-auto object-contain"
+              src="https://lh3.googleusercontent.com/aida/AEtjO1Wttn6xvX0PRMYZ0BaBU93nsdphIfMFrssuh7qC9zk9xn3uffu_neIxY2wqe_0HKoR6rou2wVWkbgdrN0YfdarF-KuHWcsgjvIm-2g9onoqTY93d-mmiC3MDpXgFWqamACNDGSGAzoIetPpFS4HEqHqQizkZ79f7nEilbAJYV8wMpgZTj_HEQvz5LZpXfWIL8ShVXY21iZvPtVU3gUcMRmleE1LBSXpkQytUwr7q0dG"
+            />
+            <div className="flex flex-col">
+              <span className="font-headline-sm text-headline-sm text-primary tracking-tight font-bold uppercase leading-none">
+                MM Engineering Works
+              </span>
+              <span className="font-label-sm text-label-sm text-secondary tracking-widest uppercase font-semibold mt-0.5">
+                Estd. 1990 • Kolkata
+              </span>
+            </div>
+          </Link>
+        </div>
+
+        {/* Desktop Nav */}
+        <nav className="hidden lg:flex items-center gap-space-lg h-full">
+          {navLinks.map((link) => (
+            <NavLink
+              key={link.path}
+              to={link.path}
+              end={link.path === '/'}
+              className={({ isActive }) =>
+                `h-full inline-flex items-center font-label-lg text-label-lg transition-colors ${
+                  isActive
+                    ? 'text-primary border-b-2 border-primary font-semibold'
+                    : 'text-on-surface-variant hover:text-on-surface'
+                }`
+              }
+            >
+              {link.name}
+            </NavLink>
+          ))}
+        </nav>
+
+        {/* Action Controls */}
+        <div className="flex items-center gap-space-md">
+          <button
+            onClick={handleQuoteClick}
+            type="button"
+            className="inline-flex items-center justify-center bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-lg text-label-lg px-space-lg py-2.5 rounded-lg border border-secondary transition-colors uppercase tracking-wider font-semibold shadow-sm cursor-pointer"
+          >
+            Request a Quote
+          </button>
+          <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0">
+            <span className="material-symbols-outlined text-on-primary text-[18px]">person</span>
+          </div>
+
+          {/* Mobile Menu Button */}
+          <button
+            type="button"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            className="lg:hidden p-2 text-primary hover:bg-surface-container rounded-lg focus:outline-none"
+            aria-label="Toggle Navigation Menu"
+          >
+            <span className="material-symbols-outlined text-[24px]">
+              {mobileMenuOpen ? 'close' : 'menu'}
+            </span>
+          </button>
+        </div>
+      </div>
+
+      {/* Mobile Dropdown Nav */}
+      {mobileMenuOpen && (
+        <div className="lg:hidden bg-surface-container-lowest border-t border-outline-variant/30 px-margin py-space-md shadow-lg animate-fade-in">
+          <nav className="flex flex-col gap-2">
+            {navLinks.map((link) => (
+              <NavLink
+                key={link.path}
+                to={link.path}
+                end={link.path === '/'}
+                onClick={() => setMobileMenuOpen(false)}
+                className={({ isActive }) =>
+                  `px-3 py-2 rounded-lg font-label-lg text-label-lg uppercase tracking-wider transition-colors ${
+                    isActive
+                      ? 'bg-primary text-on-primary font-semibold'
+                      : 'text-on-surface hover:bg-surface-container'
+                  }`
+                }
+              >
+                {link.name}
+              </NavLink>
+            ))}
+          </nav>
+        </div>
+      )}
+    </header>
+  );
+}
+

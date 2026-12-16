@@ -1,0 +1,235 @@
+import { useState } from 'react';
+
+export default function RFQModal({ isOpen, onClose, initialProduct = '', initialCategory = '', initialMaterial = '' }) {
+  const [submitted, setSubmitted] = useState(false);
+  const [refId, setRefId] = useState('');
+  const [formData, setFormData] = useState({
+    name: '',
+    company: '',
+    email: '',
+    phone: '',
+    category: initialCategory || 'screws',
+    material: initialMaterial || 'Stainless Steel',
+    specs: initialProduct ? `Inquiry for: ${initialProduct}` : '',
+    quantity: '',
+    notes: '',
+  });
+
+  if (!isOpen) return null;
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    const generatedRef = 'MM-' + Math.floor(100000 + Math.random() * 900000);
+    setRefId(generatedRef);
+    setSubmitted(true);
+  };
+
+  const resetAndClose = () => {
+    setSubmitted(false);
+    onClose();
+  };
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-primary/80 backdrop-blur-sm overflow-y-auto animate-fade-in">
+      <div className="bg-surface-container-lowest rounded-xl max-w-2xl w-full p-space-lg lg:p-space-xl shadow-2xl relative my-8">
+        <button
+          onClick={resetAndClose}
+          type="button"
+          className="absolute top-4 right-4 text-on-surface-variant hover:text-primary p-1 rounded-full hover:bg-surface-container transition-colors"
+          aria-label="Close Modal"
+        >
+          <span className="material-symbols-outlined text-[24px]">close</span>
+        </button>
+
+        <div className="flex items-center gap-space-xs text-secondary font-label-sm text-label-sm uppercase tracking-widest font-bold mb-1">
+          <span className="material-symbols-outlined text-[18px]">precision_manufacturing</span>
+          <span>Instant Industrial RFQ Request</span>
+        </div>
+        <h3 className="font-headline-lg text-headline-lg text-primary font-bold">
+          Request Quotation &amp; Technical Feasibility
+        </h3>
+        <p className="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-space-md">
+          Direct inquiry to Kolkata Works engineering desk. Technical estimations generated within 24 business hours.
+        </p>
+
+        {submitted ? (
+          <div className="p-space-lg bg-primary-fixed text-on-primary-fixed rounded-lg flex flex-col gap-space-sm animate-fade-in">
+            <div className="flex items-center gap-space-xs text-primary font-bold font-headline-sm">
+              <span className="material-symbols-outlined text-[26px]">task_alt</span>
+              <span>Inquiry Registered Successfully</span>
+            </div>
+            <p className="font-body-sm text-body-sm">
+              Thank you, <strong className="font-semibold">{formData.name}</strong>. Your requirement has been logged with Reference ID:{' '}
+              <span className="font-mono font-bold text-primary">{refId}</span>.
+            </p>
+            <p className="font-body-sm text-body-sm text-on-surface-variant">
+              An engineering estimator will review your tolerances and provide a formal price schedule to <strong className="font-semibold">{formData.email}</strong>.
+            </p>
+            <div className="pt-space-sm">
+              <button
+                type="button"
+                onClick={resetAndClose}
+                className="bg-primary text-on-primary px-space-lg py-2 rounded-lg font-label-md text-label-md uppercase font-bold hover:bg-primary-container transition-colors"
+              >
+                Close Window
+              </button>
+            </div>
+          </div>
+        ) : (
+          <form onSubmit={handleSubmit} className="space-y-space-md">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+              <div className="flex flex-col gap-1">
+                <label className="font-label-md text-label-md text-on-surface font-semibold">
+                  Full Name <span className="text-secondary">*</span>
+                </label>
+                <input
+                  required
+                  type="text"
+                  placeholder="e.g. Rajesh Mukherjee"
+                  value={formData.name}
+                  onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                />
+              </div>
+              <div className="flex flex-col gap-1">
+                <label className="font-label-md text-label-md text-on-surface font-semibold">
+                  Company / Organization <span className="text-secondary">*</span>
+                </label>
+                <input
+                  required
+                  type="text"
+                  placeholder="e.g. Eastern Heavy Infra Ltd."
+                  value={formData.company}
+                  onChange={(e) => setFormData({ ...formData, company: e.target.value })}
+                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+              <div className="flex flex-col gap-1">
+                <label className="font-label-md text-label-md text-on-surface font-semibold">
+                  Official Email <span className="text-secondary">*</span>
+                </label>
+                <input
+                  required
+                  type="email"
+                  placeholder="name@company.com"
+                  value={formData.email}
+                  onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                />
+              </div>
+              <div className="flex flex-col gap-1">
+                <label className="font-label-md text-label-md text-on-surface font-semibold">
+                  Phone Number <span className="text-secondary">*</span>
+                </label>
+                <input
+                  required
+                  type="tel"
+                  placeholder="+91 98300 XXXXX"
+                  value={formData.phone}
+                  onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+              <div className="flex flex-col gap-1">
+                <label className="font-label-md text-label-md text-on-surface font-semibold">
+                  Product Category <span className="text-secondary">*</span>
+                </label>
+                <select
+                  required
+                  value={formData.category}
+                  onChange={(e) => setFormData({ ...formData, category: e.target.value })}
+                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                >
+                  <option value="screws">Industrial Screws (Machine, Socket, Sheet)</option>
+                  <option value="rivets">Industrial Rivets (Solid, Semi-Tubular)</option>
+                  <option value="both">Both Screws &amp; Rivets</option>
+                  <option value="custom">Bespoke Precision Turned Components</option>
+                </select>
+              </div>
+              <div className="flex flex-col gap-1">
+                <label className="font-label-md text-label-md text-on-surface font-semibold">
+                  Material Alloy <span className="text-secondary">*</span>
+                </label>
+                <select
+                  required
+                  value={formData.material}
+                  onChange={(e) => setFormData({ ...formData, material: e.target.value })}
+                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                >
+                  <option value="Stainless Steel">Stainless Steel (SS 304 / SS 316 / SS 410)</option>
+                  <option value="Mild Steel">Mild Steel (C1018 / Grade 8.8 / 10.9)</option>
+                  <option value="Aluminium">Aluminium (AA 6061 / AA 5052)</option>
+                  <option value="Copper">Pure Copper (Cu-ETP 99.9%)</option>
+                  <option value="Brass">Brass (MS-58 / Free Cutting)</option>
+                  <option value="Other">Other / Custom Alloy</option>
+                </select>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+              <div className="flex flex-col gap-1">
+                <label className="font-label-md text-label-md text-on-surface font-semibold">
+                  Size / Thread / Standards
+                </label>
+                <input
+                  type="text"
+                  placeholder="e.g. M6 x 25mm Pan Head Phillips"
+                  value={formData.specs}
+                  onChange={(e) => setFormData({ ...formData, specs: e.target.value })}
+                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                />
+              </div>
+              <div className="flex flex-col gap-1">
+                <label className="font-label-md text-label-md text-on-surface font-semibold">
+                  Estimated Quantity <span className="text-secondary">*</span>
+                </label>
+                <input
+                  required
+                  type="text"
+                  placeholder="e.g. 25,000 pcs (Min. 5,000)"
+                  value={formData.quantity}
+                  onChange={(e) => setFormData({ ...formData, quantity: e.target.value })}
+                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                />
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-1">
+              <label className="font-label-md text-label-md text-on-surface font-semibold">
+                Technical Notes / Tolerances
+              </label>
+              <textarea
+                rows="3"
+                placeholder="Mention plating specs, DIN standards, hardness requirements or CAD drawing availability..."
+                value={formData.notes}
+                onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
+                className="w-full p-2.5 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary resize-none"
+              ></textarea>
+            </div>
+
+            <div className="flex items-center justify-between pt-2">
+              <span className="font-body-sm text-[12px] text-on-surface-variant flex items-center gap-1">
+                <span className="material-symbols-outlined text-[16px] text-secondary">encrypted</span>
+                Drawings protected under NDA
+              </span>
+              <button
+                type="submit"
+                className="inline-flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary px-space-lg py-2.5 rounded font-label-md text-label-md uppercase tracking-wider font-semibold transition-colors shadow-sm"
+              >
+                <span>Submit RFQ</span>
+                <span className="material-symbols-outlined text-[16px]">send</span>
+              </button>
+            </div>
+          </form>
+        )}
+      </div>
+    </div>
+  );
+}
+
