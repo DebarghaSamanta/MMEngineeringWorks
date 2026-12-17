@@ -1,9 +1,9 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
+import { validateRFQFields } from '../utils/rfqValidation';
+import { submitEnquiry, validateDrawingFile } from '../lib/submitEnquiry';
 
-export default function RFQModal({ isOpen, onClose, initialProduct = '', initialCategory = '', initialMaterial = '' }) {
-  const [submitted, setSubmitted] = useState(false);
-  const [refId, setRefId] = useState('');
-  const [formData, setFormData] = useState({
+function getInitialFormData(initialProduct, initialCategory, initialMaterial) {
+  return {
     name: '',
     company: '',
     email: '',
@@ -13,19 +13,85 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
     specs: initialProduct ? `Inquiry for: ${initialProduct}` : '',
     quantity: '',
     notes: '',
-  });
+  };
+}
+
+export default function RFQModal({ isOpen, onClose, initialProduct = '', initialCategory = '', initialMaterial = '' }) {
+  const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [refId, setRefId] = useState('');
+  const [error, setError] = useState('');
+  const [drawingFile, setDrawingFile] = useState(null);
+  const [honeypot, setHoneypot] = useState('');
+  const [formData, setFormData] = useState(() =>
+    getInitialFormData(initialProduct, initialCategory, initialMaterial)
+  );
+
+  useEffect(() => {
+    if (isOpen) {
+      setFormData(getInitialFormData(initialProduct, initialCategory, initialMaterial));
+      setSubmitted(false);
+      setSubmitting(false);
+      setRefId('');
+      setError('');
+      setDrawingFile(null);
+      setHoneypot('');
+    }
+  }, [isOpen, initialProduct, initialCategory, initialMaterial]);
 
   if (!isOpen) return null;
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    const generatedRef = 'MM-' + Math.floor(100000 + Math.random() * 900000);
-    setRefId(generatedRef);
-    setSubmitted(true);
+    const validationError =
+      validateRFQFields({
+        requiredStrings: [formData.name, formData.company, formData.email, formData.phone, formData.quantity],
+        phone: formData.phone,
+        quantity: formData.quantity,
+      }) || validateDrawingFile(drawingFile);
+
+    if (validationError) {
+      setError(validationError);
+      return;
+    }
+
+    setError('');
+    setSubmitting(true);
+
+    const result = await submitEnquiry(
+      {
+        source: 'rfq-modal',
+        name: formData.name.trim(),
+        company: formData.company.trim(),
+        email: formData.email.trim(),
+        phone: formData.phone.trim(),
+        category: formData.category,
+        material: formData.material,
+        specs: formData.specs.trim(),
+        quantity: formData.quantity.trim(),
+        notes: formData.notes.trim(),
+        honeypot,
+      },
+      drawingFile
+    );
+
+    setSubmitting(false);
+    if (result.ok) {
+      setRefId(result.refId);
+      setSubmitted(true);
+    } else {
+      setError(result.error);
+    }
   };
 
   const resetAndClose = () => {
     setSubmitted(false);
+    setSubmitting(false);
+    setRefId('');
+    setError('');
+    setDrawingFile(null);
+    setHoneypot('');
+    setFormData(getInitialFormData(initialProduct, initialCategory, initialMaterial));
     onClose();
   };
 
@@ -213,6 +279,37 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
               ></textarea>
             </div>
 
+            <div className="flex flex-col gap-1">
+              <label htmlFor="modalDrawingUpload" className="font-label-md text-label-md text-on-surface font-semibold">
+                Drawing / Sample Photo <span className="text-on-surface-variant font-normal">(Optional: PDF, JPG, PNG, max 5 MB)</span>
+              </label>
+              <input
+                id="modalDrawingUpload"
+                type="file"
+                accept=".pdf,.jpg,.jpeg,.png"
+                onChange={(e) => setDrawingFile(e.target.files?.[0] || null)}
+                className="w-full text-body-sm text-on-surface-variant file:mr-3 file:py-1.5 file:px-3 file:rounded file:border-0 file:bg-surface-container file:text-primary file:font-semibold hover:file:bg-surface-container-high"
+              />
+            </div>
+
+            {/* Honeypot anti-spam field */}
+            <input
+              type="text"
+              name="website"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              value={honeypot}
+              onChange={(e) => setHoneypot(e.target.value)}
+              className="hidden"
+            />
+
+            {error && (
+              <div className="p-3 bg-error-container text-on-error-container rounded text-body-sm font-medium">
+                {error}
+              </div>
+            )}
+
             <div className="flex items-center justify-between pt-2">
               <span className="font-body-sm text-[12px] text-on-surface-variant flex items-center gap-1">
                 <span className="material-symbols-outlined text-[16px] text-secondary">encrypted</span>
@@ -220,9 +317,10 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
               </span>
               <button
                 type="submit"
-                className="inline-flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary px-space-lg py-2.5 rounded font-label-md text-label-md uppercase tracking-wider font-semibold transition-colors shadow-sm"
+                disabled={submitting}
+                className="inline-flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-container disabled:opacity-60 disabled:cursor-not-allowed text-on-primary px-space-lg py-2.5 rounded font-label-md text-label-md uppercase tracking-wider font-semibold transition-colors shadow-sm cursor-pointer"
               >
-                <span>Submit RFQ</span>
+                <span>{submitting ? 'Sending...' : 'Submit RFQ'}</span>
                 <span className="material-symbols-outlined text-[16px]">send</span>
               </button>
             </div>

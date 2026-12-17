@@ -47,7 +47,7 @@ export default function HomePage({ onOpenRFQ }) {
                 <img
                   className="w-full h-full object-cover"
                   alt="Precision engineered machine screws and solid rivets"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXfBaBC1ZDMT6cig27vtEmXKw0f8tHMNUcf5gOwnf9VH6NbQkyaleefv7P_Ib5DaQALh5AInJN4iIlqi2mPsWHE_rvHGWRmRDm2f-aXuf_1OJUgyzUSpGj_cGnI9temzXKO4-Xk2E3okEGzS7vonqKMeVriNo9Wgvxv3jyVEZtL5tNtIvvhkZq6E_GQh1UjOoE5IEIT5lYQHb5YYgpxfuNkzwZrOcyR-uaNEox9-oN"
+                  src="/products/DEB_7437.JPG"
                 />
               </div>
             </div>
@@ -114,7 +114,7 @@ export default function HomePage({ onOpenRFQ }) {
                   <img
                     className="w-full h-full object-cover"
                     alt="Precision industrial machine screws in stainless steel and brass"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR11JCv0L1F3OHdr3BmY8haQdDnqJB55BVTICR3ee072nlbbWkoAxT1FwtVIEqa8Kd791L4xgq-scsOnI66Kq9WDqDnPXYFLRCVzSQDof9nAEUkxG6-vNvHPOGR9LTESon1OnkErZ5B_YlmInKNVMEFxyZz0OshBFHmb2tc7axfgaECQIbqrnbg95ibtOWL48__if2-l5a7MRjQub8he6oGxoTNqSCDZnDLim5K33g"
+                    src="/products/DEB_7434.JPG"
                   />
                 </div>
 
@@ -172,7 +172,7 @@ export default function HomePage({ onOpenRFQ }) {
                   <img
                     className="w-full h-full object-cover"
                     alt="Solid and semi-tubular rivets"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgCmYXom3ixPXy8cqM1Esrm3elthok-CKkWJ0oE7Zqcc_YhWd8VyGo7o7nmM8ANF9qoeDWKnjJ4cxo_V2HyHPjP5Vvq3r-FyEkfMk4Hkr54AUBZ6dppZ3-UjLD9CeIyopms2zf88ludqGp9AEYxldFXDnRjllnA0lg-nh9sgsxY56JjzYG7gZ5Cudiup5PWlJS2E9pl5875RWtXE75AacPZmSJaNBRJXZeqiDF5FxF"
+                    src="/products/DEB_7404.JPG"
                   />
                 </div>
 
@@ -220,36 +220,7 @@ export default function HomePage({ onOpenRFQ }) {
       {/* SECTION 3: MANUFACTURING & QUALITY PROTOCOLS */}
       <section className="w-full bg-surface-container-lowest py-space-2xl">
         <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
-            {/* Workshop Image Container */}
-            <div className="lg:col-span-5 relative">
-              <div className="bg-surface-container-high rounded-xl overflow-hidden shadow-md h-96 lg:h-[540px] relative">
-                <img
-                  className="w-full h-full object-cover"
-                  alt="Industrial cold header machine running in Kolkata fastener workshop"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtp1YUt9v-Pz3HwFbJ5YdOp4NijEAdo0cIDbSNxiAcjsvSIOd5D7DFWpV0HOMT_8-N5s4ktEkqhWFyb2Um-qGuM6NidsoyD86L_9-Q1_Q4ZDoFyLsh9F3rWEq7UfbMGqy7RirVSOE1YqMMoHElrL5aay493guYKWaRJegw5MRWju6xJO9pF9uPtvlPz1cN2gpb9IEwAiqV-lW7IFUw-6ncROTIvHDMUKWcQ5_q6nN-"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
-                <div className="absolute bottom-6 left-6 right-6 text-on-primary">
-                  <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary-fixed-dim font-bold block mb-1">
-                    Howrah &amp; Kolkata Industrial Belt
-                  </span>
-                  <p className="font-headline-sm text-headline-sm font-semibold">
-                    Continuous Multi-Die Cold Forging &amp; High-Speed Thread Generation
-                  </p>
-                </div>
-              </div>
-              <div className="absolute -top-4 -right-4 bg-secondary text-on-secondary px-4 py-3 rounded-lg shadow-lg hidden sm:flex items-center gap-2">
-                <span className="material-symbols-outlined text-[24px]">verified</span>
-                <div className="flex flex-col">
-                  <span className="font-label-sm text-label-sm font-bold uppercase">Manufacturing Unit</span>
-                  <span className="font-label-md text-label-md">ISO 9001:2015 Standards</span>
-                </div>
-              </div>
-            </div>
-
-            {/* Manufacturing & Quality Protocols Content */}
-            <div className="lg:col-span-7 flex flex-col gap-space-md">
+          <div className="flex flex-col gap-space-md">
               <div>
                 <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
                   In-House Infrastructure
@@ -257,7 +228,7 @@ export default function HomePage({ onOpenRFQ }) {
                 <h2 className="font-headline-xl text-headline-xl text-primary font-bold mt-1">
                   Manufacturing &amp; Quality Protocols
                 </h2>
-                <p className="font-body-md text-body-md text-on-surface-variant mt-space-sm leading-relaxed">
+                <p className="font-body-md text-body-md text-on-surface-variant mt-space-sm leading-relaxed max-w-3xl">
                   Our manufacturing process runs from cold press header machines to two-roll circular thread generators, with screw driver head cutting also readily available in-house.
                 </p>
               </div>
@@ -277,7 +248,7 @@ export default function HomePage({ onOpenRFQ }) {
               </div>
 
               {/* 4 Infrastructure Capabilities Grid */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-xs">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md pt-space-xs">
                 {/* Cap 1 */}
                 <div className="p-space-md bg-surface-container-low rounded-lg flex flex-col gap-space-xs">
                   <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
@@ -322,7 +293,6 @@ export default function HomePage({ onOpenRFQ }) {
                   </p>
                 </div>
               </div>
-            </div>
           </div>
         </div>
       </section>
@@ -463,228 +433,99 @@ export default function HomePage({ onOpenRFQ }) {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
             {/* Industry 1 */}
-            <div className="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col">
-              <div className="h-48 w-full bg-surface-container relative">
-                <img
-                  className="w-full h-full object-cover"
-                  alt="Fan manufacturing assembly line"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIU9AQm82_UqocIOOmwZfWni_U4H9cS7qVL21wQ2eyqZQYeimKBg_fliX7UAcmeviXBiFA57RcFUZTyCwKnV4OUmtP04zWTHFNmc_oNVJuawpnP4kONwBKFIKdYZwAv4OaRiBGjAlwSETWERWzf5QZLLijJDjNm2cAnxvbaXlkCtr2Rg8NyCupPPT0SrWUnfpRZ6P5yk47T1xeu1UYp746H4xQirMNhq4Uz3v9YMGw"
-                />
-                <div className="absolute top-3 left-3 bg-primary text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded font-bold uppercase">
+            <div className="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+              <div>
+                <span className="inline-block bg-primary text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded font-bold uppercase mb-space-sm">
                   Application 01
-                </div>
+                </span>
+                <h3 className="font-headline-lg text-headline-lg text-primary font-bold mb-space-sm">
+                  Fan Manufacturing
+                </h3>
+                <ul className="space-y-2 text-on-surface font-body-sm text-body-sm">
+                  <li className="flex items-start gap-2">
+                    <span className="material-symbols-outlined text-secondary text-[16px] mt-0.5 shrink-0">check_circle</span>
+                    <span>Machine screws (Pan, CSK, Cheese, Phillips/Round) in Mild Steel and Aluminium up to 2&quot; long.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="material-symbols-outlined text-secondary text-[16px] mt-0.5 shrink-0">check_circle</span>
+                    <span>Solid and semi-tubular rivets with zinc or brass plating for vibration-resistant fan assembly.</span>
+                  </li>
+                </ul>
               </div>
-              <div className="p-space-lg flex flex-col justify-between flex-1">
-                <div>
-                  <h3 className="font-headline-lg text-headline-lg text-primary font-bold mb-space-xs">
-                    Fan Manufacturing
-                  </h3>
-                  <p className="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
-                    Critical high-vibration fastening solutions for ceiling fans, exhaust fans, and heavy industrial blowers.
-                  </p>
-                  <ul className="space-y-1.5 text-on-surface font-body-sm text-body-sm">
-                    <li className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
-                      <span>Motor casing assembly screws</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
-                      <span>Aluminium blade mounting rivets</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
-                      <span>Downrod securement fasteners</span>
-                    </li>
-                  </ul>
-                </div>
-                <div className="pt-space-md mt-space-md bg-surface-container-low p-2 rounded">
-                  <span className="font-label-sm text-label-sm text-secondary font-bold uppercase block">
-                    Primary Alloys
-                  </span>
-                  <span className="font-label-md text-label-md text-primary font-medium">
-                    Aluminium 6061 • Mild Steel Zinc
-                  </span>
-                </div>
+              <div className="pt-space-md mt-space-md bg-surface-container-low p-2 rounded">
+                <span className="font-label-sm text-label-sm text-secondary font-bold uppercase block">
+                  Primary Alloys
+                </span>
+                <span className="font-label-md text-label-md text-primary font-medium">
+                  Aluminium • Mild Steel (Zinc / Brass Plated)
+                </span>
               </div>
             </div>
 
             {/* Industry 2 */}
-            <div className="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col">
-              <div className="h-48 w-full bg-surface-container relative">
-                <img
-                  className="w-full h-full object-cover"
-                  alt="Electrical switchgear panel and circuit breaker enclosure"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp1UVyiwQQ9MuLWrzsc_JIvI4xTytYWh5VCpVGtgZCVqRGlgHAjNPDTd5C0VFzceoxytw7KizbJEWaBxShVG38vAWYpthULCl0AQFlXT2ohH1_MEiswMtqjWlC5Zut3fGyDyi0Z86NG_-T4AYBFPPCJd27ov6SXaJ65j9yoDDzj_jzMQlylfQC0KHVFt0sS2f2PhHgWW4LlmZapp08UffY0NnaVfUxJee2xfQbYBDI"
-                />
-                <div className="absolute top-3 left-3 bg-primary text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded font-bold uppercase">
+            <div className="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+              <div>
+                <span className="inline-block bg-primary text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded font-bold uppercase mb-space-sm">
                   Application 02
-                </div>
+                </span>
+                <h3 className="font-headline-lg text-headline-lg text-primary font-bold mb-space-sm">
+                  Electrical Appliances
+                </h3>
+                <ul className="space-y-2 text-on-surface font-body-sm text-body-sm">
+                  <li className="flex items-start gap-2">
+                    <span className="material-symbols-outlined text-secondary text-[16px] mt-0.5 shrink-0">check_circle</span>
+                    <span>Copper and Brass machine screws (M4–M6, 5/32&quot;, 3/16&quot;, 1/4&quot;, 2BA, 4BA) for conductive terminals.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="material-symbols-outlined text-secondary text-[16px] mt-0.5 shrink-0">check_circle</span>
+                    <span>Solid copper &amp; brass rivets plus stainless steel screw fasteners for corrosion-free switchgear.</span>
+                  </li>
+                </ul>
               </div>
-              <div className="p-space-lg flex flex-col justify-between flex-1">
-                <div>
-                  <h3 className="font-headline-lg text-headline-lg text-primary font-bold mb-space-xs">
-                    Electrical Appliances
-                  </h3>
-                  <p className="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
-                    Conductive, non-corroding connection hardware engineered to handle steady electrical voltage and heat dissipation.
-                  </p>
-                  <ul className="space-y-1.5 text-on-surface font-body-sm text-body-sm">
-                    <li className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
-                      <span>Switchgear terminal brass screws</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
-                      <span>Copper grounding link rivets</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
-                      <span>Bakelite panel mounting hardware</span>
-                    </li>
-                  </ul>
-                </div>
-                <div className="pt-space-md mt-space-md bg-surface-container-low p-2 rounded">
-                  <span className="font-label-sm text-label-sm text-secondary font-bold uppercase block">
-                    Primary Alloys
-                  </span>
-                  <span className="font-label-md text-label-md text-primary font-medium">
-                    Free-cutting Brass • Pure ETP Copper
-                  </span>
-                </div>
+              <div className="pt-space-md mt-space-md bg-surface-container-low p-2 rounded">
+                <span className="font-label-sm text-label-sm text-secondary font-bold uppercase block">
+                  Primary Alloys
+                </span>
+                <span className="font-label-md text-label-md text-primary font-medium">
+                  Brass • Copper • Stainless Steel
+                </span>
               </div>
             </div>
 
             {/* Industry 3 */}
-            <div className="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm flex flex-col">
-              <div className="h-48 w-full bg-surface-container relative">
-                <img
-                  className="w-full h-full object-cover"
-                  alt="Heavy steel mechanical enclosures and automation equipment"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGRJrtcEd2YEPrQ-RoM75fMX5wQhk4Bav8QKMSAmokLSICq120Bxh_vlwtI7d038F0bc04MXmzFYeNfhFEIXcRjG01-Hga-gwPzrrjYXC1RVO-9RJ9d8WQGLQo73R8_OuQ0xPumkLCDWlBieb9WEQz2c_5j6GhUtJrv1cXzIbxZXgFrTeym-K7xeQ3ZiNYaVJAX_RjYxjSOtt-Wf7NwpICn2wpBfjYqG-nfGTJ7B_T"
-                />
-                <div className="absolute top-3 left-3 bg-primary text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded font-bold uppercase">
+            <div className="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+              <div>
+                <span className="inline-block bg-primary text-on-primary font-label-sm text-label-sm px-2.5 py-1 rounded font-bold uppercase mb-space-sm">
                   Application 03
-                </div>
+                </span>
+                <h3 className="font-headline-lg text-headline-lg text-primary font-bold mb-space-sm">
+                  Industrial Assembly
+                </h3>
+                <ul className="space-y-2 text-on-surface font-body-sm text-body-sm">
+                  <li className="flex items-start gap-2">
+                    <span className="material-symbols-outlined text-secondary text-[16px] mt-0.5 shrink-0">check_circle</span>
+                    <span>Stainless steel screw fasteners and mild steel machine screws across Metric, Imperial, and BA sizes.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <span className="material-symbols-outlined text-secondary text-[16px] mt-0.5 shrink-0">check_circle</span>
+                    <span>Solid precision rivets (Round/Dome, Pan, CSK, Cheese) &amp; semi-tubular rivets for premium fastening.</span>
+                  </li>
+                </ul>
               </div>
-              <div className="p-space-lg flex flex-col justify-between flex-1">
-                <div>
-                  <h3 className="font-headline-lg text-headline-lg text-primary font-bold mb-space-xs">
-                    Industrial Assembly
-                  </h3>
-                  <p className="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
-                    High tensile fasteners engineered for heavy framework, architectural HVAC ducts, and machinery cabinets.
-                  </p>
-                  <ul className="space-y-1.5 text-on-surface font-body-sm text-body-sm">
-                    <li className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
-                      <span>Sheet metal framework self-tappers</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
-                      <span>Solid machine structural rivets</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <span className="material-symbols-outlined text-secondary text-[16px]">check_circle</span>
-                      <span>Socket head cap locking screws</span>
-                    </li>
-                  </ul>
-                </div>
-                <div className="pt-space-md mt-space-md bg-surface-container-low p-2 rounded">
-                  <span className="font-label-sm text-label-sm text-secondary font-bold uppercase block">
-                    Primary Alloys
-                  </span>
-                  <span className="font-label-md text-label-md text-primary font-medium">
-                    Grade 8.8 MS • Stainless Steel 304
-                  </span>
-                </div>
+              <div className="pt-space-md mt-space-md bg-surface-container-low p-2 rounded">
+                <span className="font-label-sm text-label-sm text-secondary font-bold uppercase block">
+                  Primary Alloys
+                </span>
+                <span className="font-label-md text-label-md text-primary font-medium">
+                  Stainless Steel • Mild Steel • Aluminium
+                </span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* SECTION 6: GALLERY PREVIEW */}
-      <section className="w-full bg-surface-container-lowest py-space-2xl">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-md">
-            <div>
-              <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
-                On-Site Visuals
-              </span>
-              <h2 className="font-headline-xl text-headline-xl text-primary font-bold mt-1">
-                Workshop &amp; Production Floor
-              </h2>
-            </div>
-            {/* <Link
-              to="/gallery"
-              className="inline-flex items-center gap-2 font-label-lg text-label-lg text-secondary font-semibold hover:text-on-secondary-container transition-colors"
-            >
-              <span>View Full Plant Gallery</span>
-              <span className="material-symbols-outlined text-[20px]">arrow_forward</span>
-            </Link> */}
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
-            <div className="group relative h-64 rounded-lg overflow-hidden bg-surface-container shadow-sm">
-              <img
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtp1YUt9v-Pz3HwFbJ5YdOp4NijEAdo0cIDbSNxiAcjsvSIOd5D7DFWpV0HOMT_8-N5s4ktEkqhWFyb2Um-qGuM6NidsoyD86L_9-Q1_Q4ZDoFyLsh9F3rWEq7UfbMGqy7RirVSOE1YqMMoHElrL5aay493guYKWaRJegw5MRWju6xJO9pF9uPtvlPz1cN2gpb9IEwAiqV-lW7IFUw-6ncROTIvHDMUKWcQ5_q6nN-"
-                alt="Cold Heading Headers"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent flex flex-col justify-end p-space-md text-on-primary">
-                <span className="font-label-sm uppercase tracking-wider text-secondary-fixed-dim font-bold">
-                  Machinery
-                </span>
-                <span className="font-headline-sm font-semibold">Cold Heading Bay</span>
-              </div>
-            </div>
-
-            <div className="group relative h-64 rounded-lg overflow-hidden bg-surface-container shadow-sm">
-              <img
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR11JCv0L1F3OHdr3BmY8haQdDnqJB55BVTICR3ee072nlbbWkoAxT1FwtVIEqa8Kd791L4xgq-scsOnI66Kq9WDqDnPXYFLRCVzSQDof9nAEUkxG6-vNvHPOGR9LTESon1OnkErZ5B_YlmInKNVMEFxyZz0OshBFHmb2tc7axfgaECQIbqrnbg95ibtOWL48__if2-l5a7MRjQub8he6oGxoTNqSCDZnDLim5K33g"
-                alt="Thread Rolling Section"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent flex flex-col justify-end p-space-md text-on-primary">
-                <span className="font-label-sm uppercase tracking-wider text-secondary-fixed-dim font-bold">
-                  Forming
-                </span>
-                <span className="font-headline-sm font-semibold">Thread Rolling Line</span>
-              </div>
-            </div>
-
-            <div className="group relative h-64 rounded-lg overflow-hidden bg-surface-container shadow-sm">
-              <img
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYxy_PfyFYo-30_3TtGbR6Ui-ElKrFVYAadf_Ovu0gRURlFPgivcucVSBMFkgpJF87lUE04-gjVlWhlNe9d-Xc5HvdpmwxTE1Em1LcNESoo9q0P4JV9wmWYAfGaCJ9hNZyz_CJXmM5KXyzE30swGaG39I2EGxXoYYiwjWBioEkFeF8GYdi8MJaFRgzNgOuytePEeoqW0OS0vNSkPswB9mDz4Tamz1K_STQVgJv736c"
-                alt="Material Stores & Warehouse"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent flex flex-col justify-end p-space-md text-on-primary">
-                <span className="font-label-sm uppercase tracking-wider text-secondary-fixed-dim font-bold">
-                  Storage
-                </span>
-                <span className="font-headline-sm font-semibold">Wire Coil &amp; Stores</span>
-              </div>
-            </div>
-
-            <div className="group relative h-64 rounded-lg overflow-hidden bg-surface-container shadow-sm">
-              <img
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgCmYXom3ixPXy8cqM1Esrm3elthok-CKkWJ0oE7Zqcc_YhWd8VyGo7o7nmM8ANF9qoeDWKnjJ4cxo_V2HyHPjP5Vvq3r-FyEkfMk4Hkr54AUBZ6dppZ3-UjLD9CeIyopms2zf88ludqGp9AEYxldFXDnRjllnA0lg-nh9sgsxY56JjzYG7gZ5Cudiup5PWlJS2E9pl5875RWtXE75AacPZmSJaNBRJXZeqiDF5FxF"
-                alt="Quality Testing Lab"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent flex flex-col justify-end p-space-md text-on-primary">
-                <span className="font-label-sm uppercase tracking-wider text-secondary-fixed-dim font-bold">
-                  Testing
-                </span>
-                <span className="font-headline-sm font-semibold">Optical QA &amp; Sizing</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* SECTION 7: FINAL CALL TO ACTION */}
+      {/* SECTION 6: FINAL CALL TO ACTION */}
       <section className="w-full bg-primary text-on-primary py-space-2xl px-margin lg:px-margin-lg">
         <div className="max-w-[1408px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-space-xl">
           <div className="flex flex-col gap-space-sm max-w-2xl text-left">

@@ -1,8 +1,15 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
+import { validateRFQFields } from '../utils/rfqValidation';
+import { submitEnquiry, validateDrawingFile } from '../lib/submitEnquiry';
 
 export default function ContactPage() {
   const [enquiryType, setEnquiryType] = useState('bulk');
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [refId, setRefId] = useState('');
+  const [error, setError] = useState('');
+  const [drawingFile, setDrawingFile] = useState(null);
+  const [honeypot, setHoneypot] = useState('');
   const [formData, setFormData] = useState({
     fullName: '',
     companyName: '',
@@ -15,9 +22,58 @@ export default function ContactPage() {
     technicalNotes: '',
   });
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
+    const validationError =
+      validateRFQFields({
+        requiredStrings: [
+          formData.fullName,
+          formData.companyName,
+          formData.email,
+          formData.phone,
+          formData.dimensions,
+          formData.quantity,
+        ],
+        phone: formData.phone,
+        quantity: formData.quantity,
+      }) || validateDrawingFile(drawingFile);
+
+    if (validationError) {
+      setError(validationError);
+      setSubmitted(false);
+      return;
+    }
+
+    setError('');
+    setSubmitted(false);
+    setSubmitting(true);
+
+    const result = await submitEnquiry(
+      {
+        source: 'contact-page',
+        name: formData.fullName.trim(),
+        company: formData.companyName.trim(),
+        email: formData.email.trim(),
+        phone: formData.phone.trim(),
+        enquiryType,
+        category: formData.productCategory,
+        material: formData.materialRequirement,
+        specs: formData.dimensions.trim(),
+        quantity: formData.quantity.trim(),
+        notes: formData.technicalNotes.trim(),
+        honeypot,
+      },
+      drawingFile
+    );
+
+    setSubmitting(false);
+    if (result.ok) {
+      setRefId(result.refId);
+      setSubmitted(true);
+    } else {
+      setError(result.error);
+      setSubmitted(false);
+    }
   };
 
   return (
@@ -268,13 +324,40 @@ export default function ContactPage() {
                   ></textarea>
                 </div>
 
+                {/* Optional Drawing Upload */}
+                <div className="flex flex-col gap-space-xs">
+                  <label className="font-label-md text-label-md text-on-surface font-medium" htmlFor="contactDrawingUpload">
+                    Drawing / Sample Photo <span className="text-on-surface-variant font-normal">(Optional: PDF, JPG, PNG, max 5 MB)</span>
+                  </label>
+                  <input
+                    id="contactDrawingUpload"
+                    type="file"
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    onChange={(e) => setDrawingFile(e.target.files?.[0] || null)}
+                    className="w-full text-body-sm text-on-surface-variant file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:bg-surface-container file:text-primary file:font-semibold hover:file:bg-surface-container-high"
+                  />
+                </div>
+
+                {/* Honeypot anti-spam field */}
+                <input
+                  type="text"
+                  name="website"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  value={honeypot}
+                  onChange={(e) => setHoneypot(e.target.value)}
+                  className="hidden"
+                />
+
                 {/* Submit Action & Privacy Clause */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md pt-space-xs">
                   <button
-                    className="inline-flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-space-xl py-3 rounded-lg uppercase tracking-wider font-bold transition-colors shadow-md group cursor-pointer"
+                    className="inline-flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-container disabled:opacity-60 disabled:cursor-not-allowed text-on-primary font-label-lg text-label-lg px-space-xl py-3 rounded-lg uppercase tracking-wider font-bold transition-colors shadow-md group cursor-pointer"
                     type="submit"
+                    disabled={submitting}
                   >
-                    <span>Submit Technical RFQ</span>
+                    <span>{submitting ? 'Sending...' : 'Submit Technical RFQ'}</span>
                     <span className="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">
                       arrow_forward
                     </span>
@@ -287,6 +370,13 @@ export default function ContactPage() {
                   </div>
                 </div>
 
+                {/* Validation Error State */}
+                {error && (
+                  <div className="p-space-md bg-error-container text-on-error-container rounded-lg text-body-sm font-medium">
+                    {error}
+                  </div>
+                )}
+
                 {/* Submission Feedback State */}
                 {submitted && (
                   <div className="p-space-md bg-primary-fixed text-on-primary-fixed rounded-lg flex items-start gap-space-md mt-space-sm animate-fade-in">
@@ -296,6 +386,11 @@ export default function ContactPage() {
                         Inquiry Queued for Engineering Estimation
                       </span>
                       <span className="font-body-sm text-body-sm text-on-surface-variant">
+                        {refId ? (
+                          <>
+                            Reference ID: <strong className="font-mono text-primary">{refId}</strong>.{' '}
+                          </>
+                        ) : null}
                         Acknowledgement receipt generated. Our Kolkata Works technical desk will review tolerances and dispatch formal RFQ documentation within 24 operational hours.
                       </span>
                     </div>

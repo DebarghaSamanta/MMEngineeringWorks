@@ -274,8 +274,8 @@ export default function ProductsPage({ onOpenRFQ }) {
                   <span className="text-secondary font-bold">Cold Forging Lines</span>
                 </div>
                 <div className="flex items-baseline gap-space-sm">
-                  <span className="font-headline-lg text-headline-lg text-primary font-bold">14.8M+</span>
-                  <span className="font-body-sm text-body-sm text-on-surface-variant">Fasteners / Month Capacity</span>
+                  <span className="font-headline-lg text-headline-lg text-primary font-bold">2500kg+</span>
+                  <span className="font-body-sm text-body-sm text-on-surface-variant">Per Month Capacity</span>
                 </div>
                 {/* Precision Micro Sparkline (SVG) */}
                 <div className="w-full h-8 pt-1">

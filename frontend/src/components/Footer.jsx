@@ -72,17 +72,19 @@ export default function Footer({ onOpenRFQ }) {
               <div className="flex items-start gap-space-xs">
                 <span className="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">factory</span>
                 <span>
-                  Industrial Estate, Howrah &amp; Kolkata Region,<br />
-                  West Bengal 711101, India
+                  82/1, Raja Ram Mohan Roy Road,<br />
+                  Kolkata - 700008, West Bengal, India
                 </span>
               </div>
               <div className="flex items-center gap-space-xs">
                 <span className="material-symbols-outlined text-[18px] text-secondary shrink-0">call</span>
-                <span>+91 (033) 2654-XXXX / +91 98300-XXXXX</span>
+                <span>9674661021</span>
               </div>
               <div className="flex items-center gap-space-xs">
                 <span className="material-symbols-outlined text-[18px] text-secondary shrink-0">mail</span>
-                <span>sales@mmengineeringworks.com</span>
+                <a href="mailto:mmeworks10@gmail.com" className="hover:text-primary transition-colors">
+                  mmeworks10@gmail.com
+                </a>
               </div>
               <div className="flex items-start gap-space-xs pt-space-xs">
                 <span className="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">schedule</span>
