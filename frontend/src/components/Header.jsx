@@ -58,7 +58,7 @@ export default function Header({ onOpenRFQ }) {
             />
             <div className="flex flex-col min-w-0">
               <span className="font-headline-sm text-[14px] sm:text-headline-sm text-primary tracking-tight font-bold uppercase leading-none truncate">
-                MM Engineering Works
+                M.M Engineering Works
               </span>
               <span className="font-label-sm text-label-sm text-secondary tracking-widest uppercase font-semibold mt-0.5">
                 Estd. 1990 • Kolkata
@@ -75,10 +75,9 @@ export default function Header({ onOpenRFQ }) {
               to={link.path}
               end={link.path === '/'}
               className={({ isActive }) =>
-                `h-full inline-flex items-center font-label-lg text-label-lg transition-colors ${
-                  isActive
-                    ? 'text-primary border-b-2 border-primary font-semibold'
-                    : 'text-on-surface-variant hover:text-on-surface'
+                `h-full inline-flex items-center font-label-lg text-label-lg transition-colors ${isActive
+                  ? 'text-primary border-b-2 border-primary font-semibold'
+                  : 'text-on-surface-variant hover:text-on-surface'
                 }`
               }
             >
@@ -125,10 +124,9 @@ export default function Header({ onOpenRFQ }) {
                 end={link.path === '/'}
                 onClick={() => setMobileMenuOpen(false)}
                 className={({ isActive }) =>
-                  `min-h-[44px] flex items-center px-3 py-2 rounded-lg font-label-lg text-label-lg uppercase tracking-wider transition-colors ${
-                    isActive
-                      ? 'bg-primary text-on-primary font-semibold'
-                      : 'text-on-surface hover:bg-surface-container'
+                  `min-h-[44px] flex items-center px-3 py-2 rounded-lg font-label-lg text-label-lg uppercase tracking-wider transition-colors ${isActive
+                    ? 'bg-primary text-on-primary font-semibold'
+                    : 'text-on-surface hover:bg-surface-container'
                   }`
                 }
               >
