@@ -238,11 +238,11 @@ export default function ProductsPage({ onOpenRFQ }) {
   return (
     <div className="flex flex-col w-full">
       {/* Top Technical Breadcrumbs & Section Title */}
-      <section className="w-full bg-surface-container-low py-space-xl">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
+      <section className="w-full bg-surface-container-low py-8 sm:py-space-xl">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="flex flex-col gap-space-md">
             {/* Technical Meta Bar */}
-            <div className="flex flex-wrap items-center justify-end gap-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+            <div className="flex flex-wrap items-center justify-start sm:justify-end gap-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
               <div className="flex items-center gap-space-md font-label-sm">
                 <span className="inline-flex items-center gap-space-xs px-space-sm py-0.5 rounded bg-surface-container-high text-primary font-medium">
                   <span className="w-1.5 h-1.5 rounded-full bg-secondary"></span> DIN • ISO • IS Compliant
@@ -259,10 +259,10 @@ export default function ProductsPage({ onOpenRFQ }) {
                 <span className="font-label-md text-label-md text-secondary uppercase tracking-widest font-bold">
                   Standard &amp; Bespoke Fastening Components
                 </span>
-                <h1 className="font-display-lg text-display-lg text-primary tracking-tight font-bold">
+                <h1 className="font-display-lg text-[30px] leading-[38px] sm:text-[38px] lg:text-display-lg text-primary tracking-tight font-bold">
                   Our Products
                 </h1>
-                <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mt-space-xs">
+                <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant max-w-2xl mt-space-xs">
                   Explore our range of precision-manufactured screws and rivets, available in different materials, shapes and sizes. Engineered for structural rigor, heavy plant operations, and electrical conductivity.
                 </p>
               </div>
@@ -291,14 +291,14 @@ export default function ProductsPage({ onOpenRFQ }) {
       </section>
 
       {/* Product Catalogue Grid */}
-      <section className="w-full py-space-2xl bg-surface">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
-          <div className="flex items-center justify-between mb-space-lg">
+      <section className="w-full py-10 sm:py-space-xl lg:py-space-2xl bg-surface">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
+          <div className="flex items-center justify-between mb-6 lg:mb-space-lg">
             <div>
               <span className="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-widest">
                 Manufacturing Specifications
               </span>
-              <h2 className="font-headline-lg text-headline-lg text-primary font-bold">
+              <h2 className="font-headline-lg text-[22px] leading-[30px] sm:text-headline-lg text-primary font-bold">
                 Standard Production Portfolio
               </h2>
             </div>
@@ -361,11 +361,11 @@ export default function ProductsPage({ onOpenRFQ }) {
                   )}
 
                   {/* Detailed Spec Table */}
-                  <div className="bg-surface-container-low rounded p-space-sm space-y-1 text-[13px] font-body-sm">
+                  <div className="bg-surface-container-low rounded p-space-sm space-y-1.5 text-[14px] sm:text-[13px] font-body-sm">
                     {prod.specs.map((s, idx) => (
-                      <div key={idx} className="flex justify-between gap-space-sm py-0.5">
+                      <div key={idx} className="flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-space-sm py-1 sm:py-0.5 border-b border-outline-variant/15 last:border-b-0">
                         <span className="text-on-surface-variant shrink-0">{s.label}</span>
-                        <span className="font-semibold text-primary font-mono text-right">{s.value}</span>
+                        <span className="font-semibold text-primary font-mono sm:text-right break-words">{s.value}</span>
                       </div>
                     ))}
                   </div>
@@ -377,18 +377,18 @@ export default function ProductsPage({ onOpenRFQ }) {
       </section>
 
       {/* Actual Product Photos Grid */}
-      <section className="w-full py-space-2xl bg-surface-container-low">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-md">
+      <section className="w-full py-10 sm:py-space-xl lg:py-space-2xl bg-surface-container-low">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-6 lg:mb-space-xl gap-space-md">
             <div>
               <span className="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-widest">
                 Actual Plant Production
               </span>
-              <h2 className="font-headline-lg text-headline-lg text-primary font-bold mt-1">
+              <h2 className="font-headline-lg text-[22px] leading-[30px] sm:text-headline-lg text-primary font-bold mt-1">
                 Product Showcase &amp; Sample Photographs
               </h2>
             </div>
-            <p className="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+            <p className="font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant max-w-md">
               Real photographs of screws, rivets, head profiles, and plated finishes manufactured at our Kolkata facility.
             </p>
           </div>

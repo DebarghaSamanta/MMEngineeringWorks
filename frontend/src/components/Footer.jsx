@@ -2,9 +2,9 @@ import { Link } from 'react-router-dom';
 
 export default function Footer({ onOpenRFQ }) {
   return (
-    <footer className="w-full bg-surface-container-low border-t border-outline-variant/40 mt-space-2xl">
-      <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg pt-space-2xl pb-space-xl">
-        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-12 gap-gutter-lg pb-space-2xl border-b border-outline-variant/30">
+    <footer className="w-full bg-surface-container-low border-t border-outline-variant/40 mt-space-xl lg:mt-space-2xl">
+      <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg pt-10 pb-8 lg:pt-space-2xl lg:pb-space-xl">
+        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-12 gap-space-lg lg:gap-gutter-lg pb-10 lg:pb-space-2xl border-b border-outline-variant/30">
           {/* Col 1: Overview */}
           <div className="lg:col-span-5 flex flex-col gap-space-md">
             <div className="flex flex-col">
@@ -15,7 +15,7 @@ export default function Footer({ onOpenRFQ }) {
                 Metallurgical Precision Since 1990
               </span>
             </div>
-            <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            <p className="font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant leading-relaxed">
               Premier Kolkata-based manufacturer and supplier of precision cold-forged industrial fasteners, heavy machine screws, and solid structural rivets engineered to DIN, ISO, and ASTM metallurgical specifications.
             </p>
             <div className="flex items-center gap-space-sm font-label-sm text-label-sm text-on-surface-variant">
@@ -29,14 +29,14 @@ export default function Footer({ onOpenRFQ }) {
             <span className="font-label-lg text-label-lg uppercase tracking-wider text-primary font-bold border-l-2 border-secondary pl-space-sm">
               Quick Navigation
             </span>
-            <ul className="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
-              <li className="py-0.5">
-                <Link to="/" className="hover:text-primary transition-colors">
+            <ul className="flex flex-col gap-1 sm:gap-space-xs font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant">
+              <li>
+                <Link to="/" className="inline-flex items-center min-h-[44px] sm:min-h-0 py-0.5 hover:text-primary transition-colors">
                   Company Overview (Home)
                 </Link>
               </li>
-              <li className="py-0.5">
-                <Link to="/products" className="hover:text-primary transition-colors">
+              <li>
+                <Link to="/products" className="inline-flex items-center min-h-[44px] sm:min-h-0 py-0.5 hover:text-primary transition-colors">
                   Product Catalog
                 </Link>
               </li>
@@ -45,8 +45,8 @@ export default function Footer({ onOpenRFQ }) {
                   Plant &amp; Testing Gallery
                 </Link>
               </li> */}
-              <li className="py-0.5">
-                <Link to="/about-us" className="hover:text-primary transition-colors">
+              <li>
+                <Link to="/about-us" className="inline-flex items-center min-h-[44px] sm:min-h-0 py-0.5 hover:text-primary transition-colors">
                   About MM Engineering
                 </Link>
               </li>
@@ -55,8 +55,8 @@ export default function Footer({ onOpenRFQ }) {
                   Client Testimonials
                 </Link>
               </li> */}
-              <li className="py-0.5">
-                <Link to="/contact-us" className="hover:text-primary transition-colors">
+              <li>
+                <Link to="/contact-us" className="inline-flex items-center min-h-[44px] sm:min-h-0 py-0.5 hover:text-primary transition-colors">
                   Contact &amp; Works Location
                 </Link>
               </li>
@@ -98,22 +98,22 @@ export default function Footer({ onOpenRFQ }) {
         </div>
 
         {/* Bottom Strip */}
-        <div className="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+        <div className="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-center md:text-left">
           <p className="font-body-sm text-body-sm text-on-surface-variant">
             &copy; 1990–2025 MM Engineering Works. All rights reserved. Precision Fastener Manufacturers.
           </p>
-          <div className="flex items-center gap-space-lg font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
+          <div className="flex flex-wrap items-center justify-center gap-x-space-md gap-y-1 font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
             {onOpenRFQ ? (
-              <button onClick={onOpenRFQ} type="button" className="hover:text-primary transition-colors cursor-pointer">
+              <button onClick={onOpenRFQ} type="button" className="inline-flex items-center min-h-[44px] sm:min-h-0 hover:text-primary transition-colors cursor-pointer">
                 Request RFQ
               </button>
             ) : (
-              <Link to="/contact-us" className="hover:text-primary transition-colors">
+              <Link to="/contact-us" className="inline-flex items-center min-h-[44px] sm:min-h-0 hover:text-primary transition-colors">
                 Request RFQ
               </Link>
             )}
             <span className="text-outline-variant/60">•</span>
-            <Link to="/contact-us" className="hover:text-primary transition-colors">
+            <Link to="/contact-us" className="inline-flex items-center min-h-[44px] sm:min-h-0 hover:text-primary transition-colors">
               Kolkata Plant Visit
             </Link>
             <span className="text-outline-variant/60">•</span>

@@ -4,23 +4,23 @@ export default function AboutPage({ onOpenRFQ }) {
   return (
     <div className="flex flex-col w-full">
       {/* SECTION 1: HERO & BREADCRUMB */}
-      <section className="w-full bg-surface-container-low py-space-xl">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
+      <section className="w-full bg-surface-container-low py-8 sm:py-space-xl">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="flex flex-col gap-space-sm max-w-3xl">
             <div className="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary uppercase tracking-widest font-bold">
               <span className="inline-block w-2 h-2 rounded-full bg-secondary"></span>
               <span>Our Profile &amp; Manufacturing Legacy</span>
             </div>
-            <h1 className="font-display-lg text-display-lg text-primary tracking-tight font-bold">
+            <h1 className="font-display-lg text-[28px] leading-[36px] sm:text-[36px] lg:text-display-lg text-primary tracking-tight font-bold">
               Engineering Precision Fasteners Since 1990
             </h1>
-            <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+            <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant leading-relaxed">
               Based in the industrial manufacturing heartland of Kolkata, MM Engineering Works has spent over three decades manufacturing high-tensile screws, cold-forged rivets, and custom structural fasteners for India&apos;s leading electrical, appliance, and heavy industrial original equipment manufacturers.
             </p>
           </div>
 
           {/* Quick Metrics */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-gutter mt-space-xl pt-space-lg">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 sm:gap-gutter mt-6 sm:mt-space-xl pt-4 sm:pt-space-lg">
             <div className="bg-surface-container-lowest p-space-md rounded-lg shadow-sm">
               <span className="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block">
                 Founding Year
@@ -54,9 +54,9 @@ export default function AboutPage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 2: HIGHLIGHTED OUR STORY */}
-      <section className="w-full py-space-2xl bg-surface">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
-          <div className="bg-surface-container-lowest border-l-4 border-secondary p-space-xl lg:p-space-2xl rounded-2xl shadow-md relative overflow-hidden">
+      <section className="w-full py-10 sm:py-space-xl lg:py-space-2xl bg-surface">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
+          <div className="bg-surface-container-lowest border-l-4 border-secondary p-5 sm:p-space-xl lg:p-space-2xl rounded-2xl shadow-md relative overflow-hidden">
             {/* Subtle Industrial Watermark / Accent */}
             <div className="absolute right-0 top-0 bottom-0 w-1/3 opacity-5 pointer-events-none hidden md:flex items-center justify-center">
               <span className="material-symbols-outlined text-[320px] text-primary">precision_manufacturing</span>
@@ -68,15 +68,15 @@ export default function AboutPage({ onOpenRFQ }) {
                 <span>Our Story • Metallurgical Precision Since 1990</span>
               </div>
 
-              <h2 className="font-display-lg text-display-lg text-primary font-bold tracking-tight">
+              <h2 className="font-display-lg text-[24px] leading-[32px] sm:text-[34px] lg:text-display-lg text-primary font-bold tracking-tight">
                 From Local Engineering Workshop to Trusted OEM Tier-1 Partner
               </h2>
 
-              <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+              <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant leading-relaxed">
                 MM Engineering Works was established in 1990 with a single cold-heading line and a resolute philosophy: uncompromising metallurgical precision. In the decades since, we have steadily expanded our production footprint across the Kolkata industrial manufacturing belt, introducing multi-station cold-formers, automatic rotary thread rollers, optical shadow-graph inspection stations, and precision annealing furnaces.
               </p>
 
-              <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              <p className="font-body-md text-[16px] leading-[25px] sm:text-body-md text-on-surface-variant leading-relaxed">
                 Today, our components anchor critical assemblies across India—from high-RPM fan motors and switchgear contact busbars to heavy rolling stock and architectural facade framing. We serve as a direct manufacturer, eliminating middle tiers to pass on tangible cost advantages, shorter lead times, and transparent technical accountability.
               </p>
 
@@ -119,16 +119,16 @@ export default function AboutPage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 3: PRODUCTION VALUES & PILLARS */}
-      <section className="w-full py-space-2xl bg-surface">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
-          <div className="flex flex-col max-w-3xl gap-space-xs mb-space-xl">
+      <section className="w-full py-10 sm:py-space-xl lg:py-space-2xl bg-surface">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
+          <div className="flex flex-col max-w-3xl gap-space-xs mb-6 lg:mb-space-xl">
             <span className="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-bold">
               Core Principles
             </span>
-            <h2 className="font-headline-xl text-headline-xl text-primary font-bold">
+            <h2 className="font-headline-xl text-[24px] leading-[32px] sm:text-[30px] lg:text-headline-xl text-primary font-bold">
               Engineering Principles That Guide Every Lot
             </h2>
-            <p className="font-body-md text-body-md text-on-surface-variant mt-1">
+            <p className="font-body-md text-[16px] sm:text-body-md text-on-surface-variant mt-1">
               Industrial fasteners are tiny components with gigantic responsibility. We treat every manufacturing parameter with rigorous care.
             </p>
           </div>
@@ -174,18 +174,18 @@ export default function AboutPage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 4: CLIENT TESTIMONIALS */}
-      <section id="testimonials" className="w-full py-space-2xl bg-surface-container-low">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg flex flex-col gap-space-xl">
+      <section id="testimonials" className="w-full py-10 sm:py-space-xl lg:py-space-2xl bg-surface-container-low">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg flex flex-col gap-space-lg lg:gap-space-xl">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
             <div className="flex flex-col gap-space-xs">
               <span className="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-bold">
                 Industrial Verification
               </span>
-              <h2 className="font-headline-xl text-headline-xl text-primary tracking-tight font-bold">
+              <h2 className="font-headline-xl text-[24px] leading-[32px] sm:text-[30px] lg:text-headline-xl text-primary tracking-tight font-bold">
                 Client Testimonials &amp; Field Evaluations
               </h2>
             </div>
-            <p className="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+            <p className="font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant max-w-md">
               Feedback sourced directly from quality assurance leads and plant procurement heads managing scheduled delivery streams.
             </p>
           </div>
@@ -331,8 +331,8 @@ export default function AboutPage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 5: FINAL CTA */}
-      <section className="w-full bg-primary text-on-primary py-space-2xl px-margin lg:px-margin-lg">
-        <div className="max-w-[1408px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-space-xl">
+      <section className="w-full bg-primary text-on-primary py-10 sm:py-space-xl lg:py-space-2xl px-4 sm:px-margin lg:px-margin-lg">
+        <div className="max-w-[1408px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-space-lg lg:gap-space-xl">
           <div className="flex flex-col gap-space-sm max-w-2xl text-left">
             <div className="flex items-center gap-space-xs text-secondary-fixed-dim">
               <span className="material-symbols-outlined text-[20px]">corporate_fare</span>
@@ -340,17 +340,17 @@ export default function AboutPage({ onOpenRFQ }) {
                 Visit Our Manufacturing Facility
               </span>
             </div>
-            <h2 className="font-display-lg text-display-lg font-bold tracking-tight text-on-primary">
+            <h2 className="font-display-lg text-[26px] leading-[34px] sm:text-[34px] lg:text-display-lg font-bold tracking-tight text-on-primary">
               Evaluate Our Cold Forging Works in Person
             </h2>
-            <p className="font-body-lg text-body-lg text-primary-fixed-dim max-w-xl">
+            <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-primary-fixed-dim max-w-xl">
               We welcome client engineering and QA audits to inspect our tooling bays, thread rollers, and metallurgy lab at our Kolkata facility.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md w-full lg:w-auto shrink-0">
             <Link
               to="/contact-us"
-              className="inline-flex items-center justify-center bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-lg text-label-lg px-space-xl py-3.5 rounded-lg shadow-sm transition-colors uppercase tracking-wider font-semibold text-center"
+              className="min-h-[44px] inline-flex items-center justify-center bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-lg text-label-lg px-space-xl py-3.5 rounded-lg shadow-sm transition-colors uppercase tracking-wider font-semibold text-center"
             >
               Contact Works Office
             </Link>
@@ -358,14 +358,14 @@ export default function AboutPage({ onOpenRFQ }) {
               <button
                 type="button"
                 onClick={onOpenRFQ}
-                className="inline-flex items-center justify-center bg-primary-container hover:bg-surface-tint text-on-primary font-label-lg text-label-lg px-space-lg py-3.5 rounded-lg transition-colors uppercase tracking-wider font-semibold text-center cursor-pointer"
+                className="min-h-[44px] inline-flex items-center justify-center bg-primary-container hover:bg-surface-tint text-on-primary font-label-lg text-label-lg px-space-lg py-3.5 rounded-lg transition-colors uppercase tracking-wider font-semibold text-center cursor-pointer"
               >
                 Request RFQ
               </button>
             ) : (
               <Link
                 to="/contact-us"
-                className="inline-flex items-center justify-center bg-primary-container hover:bg-surface-tint text-on-primary font-label-lg text-label-lg px-space-lg py-3.5 rounded-lg transition-colors uppercase tracking-wider font-semibold text-center"
+                className="min-h-[44px] inline-flex items-center justify-center bg-primary-container hover:bg-surface-tint text-on-primary font-label-lg text-label-lg px-space-lg py-3.5 rounded-lg transition-colors uppercase tracking-wider font-semibold text-center"
               >
                 Request RFQ
               </Link>

@@ -4,11 +4,11 @@ export default function HomePage({ onOpenRFQ }) {
   return (
     <div className="flex flex-col w-full">
       {/* SECTION 1: HERO */}
-      <section className="w-full bg-surface py-space-xl lg:py-space-2xl">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
+      <section className="w-full bg-surface py-10 sm:py-space-xl lg:py-space-2xl">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
             {/* Text Column */}
-            <div className="lg:col-span-7 flex flex-col gap-space-lg">
+            <div className="lg:col-span-7 flex flex-col gap-space-md lg:gap-space-lg">
               <div className="inline-flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-high w-fit rounded">
                 <span className="w-2 h-2 rounded-full bg-secondary"></span>
                 <span className="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">
@@ -16,25 +16,25 @@ export default function HomePage({ onOpenRFQ }) {
                 </span>
               </div>
               <div className="flex flex-col gap-space-sm">
-                <h1 className="font-display-lg text-display-lg text-primary tracking-tight font-bold">
+                <h1 className="font-display-lg text-[30px] leading-[38px] sm:text-[38px] sm:leading-[46px] lg:text-display-lg text-primary tracking-tight font-bold">
                   Precision Fasteners.<br />
                   <span className="text-secondary">Built for Reliability.</span>
                 </h1>
-                <p className="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant max-w-xl">
                   Manufacturing quality screws and rivets in a range of materials, shapes and sizes to support heavy industrial requirements across India since 1990.
                 </p>
               </div>
-              <div className="flex flex-wrap items-center gap-space-md pt-space-xs">
+              <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-space-md pt-space-xs">
                 <Link
                   to="/products"
-                  className="inline-flex items-center justify-center bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-space-xl py-3 rounded-lg shadow-sm transition-colors"
+                  className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg px-space-xl py-3 rounded-lg shadow-sm transition-colors"
                 >
                   Explore Our Products
                   <span className="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
                 </Link>
                 <Link
                   to="/contact-us"
-                  className="inline-flex items-center justify-center bg-surface-container-lowest hover:bg-surface-container text-primary font-label-lg text-label-lg px-space-xl py-3 rounded-lg shadow-sm transition-colors border border-outline-variant/30"
+                  className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center bg-surface-container-lowest hover:bg-surface-container text-primary font-label-lg text-label-lg px-space-xl py-3 rounded-lg shadow-sm transition-colors border border-outline-variant/30"
                 >
                   Contact Us
                 </Link>
@@ -43,7 +43,7 @@ export default function HomePage({ onOpenRFQ }) {
 
             {/* Clean Hero Visual Showcase */}
             <div className="lg:col-span-5">
-              <div className="rounded-xl overflow-hidden shadow-lg border border-outline-variant/30 h-72 sm:h-80 lg:h-[400px] bg-surface-container">
+              <div className="rounded-xl overflow-hidden shadow-lg border border-outline-variant/30 h-60 sm:h-80 lg:h-[400px] bg-surface-container">
                 <img
                   className="w-full h-full object-cover"
                   alt="Precision engineered machine screws and solid rivets"
@@ -54,28 +54,28 @@ export default function HomePage({ onOpenRFQ }) {
           </div>
 
           {/* Trust Metrics Strip */}
-          <div className="mt-space-xl bg-surface-container-low rounded-xl px-space-lg py-space-lg shadow-sm border border-outline-variant/30">
+          <div className="mt-8 lg:mt-space-xl bg-surface-container-low rounded-xl px-4 sm:px-space-lg py-5 lg:py-space-lg shadow-sm border border-outline-variant/30">
             <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-outline-variant/30">
-              <div className="flex flex-col items-center text-center py-space-sm md:py-0 px-space-md">
-                <span className="font-display-lg text-display-lg text-primary font-bold leading-none">1990</span>
+              <div className="flex flex-col items-center text-center py-3 md:py-0 px-space-md">
+                <span className="font-display-lg text-[28px] leading-[34px] sm:text-[36px] lg:text-display-lg text-primary font-bold lg:leading-none">1990</span>
                 <span className="font-label-md text-label-md text-secondary uppercase font-semibold mt-1.5">
                   Established
                 </span>
-                <span className="font-body-sm text-body-sm text-on-surface-variant mt-0.5">35+ Years Continuous Output</span>
+                <span className="font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant mt-0.5">35+ Years Continuous Output</span>
               </div>
-              <div className="flex flex-col items-center text-center py-space-sm md:py-0 px-space-md">
-                <span className="font-display-lg text-display-lg text-primary font-bold leading-none">Pan-India</span>
+              <div className="flex flex-col items-center text-center py-3 md:py-0 px-space-md">
+                <span className="font-display-lg text-[28px] leading-[34px] sm:text-[36px] lg:text-display-lg text-primary font-bold lg:leading-none">Pan-India</span>
                 <span className="font-label-md text-label-md text-secondary uppercase font-semibold mt-1.5">
                   B2B Distribution
                 </span>
-                <span className="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Direct OEM Freight Networks</span>
+                <span className="font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant mt-0.5">Direct OEM Freight Networks</span>
               </div>
-              <div className="flex flex-col items-center text-center py-space-sm md:py-0 px-space-md">
-                <span className="font-display-lg text-display-lg text-primary font-bold leading-none">5 Core</span>
+              <div className="flex flex-col items-center text-center py-3 md:py-0 px-space-md">
+                <span className="font-display-lg text-[28px] leading-[34px] sm:text-[36px] lg:text-display-lg text-primary font-bold lg:leading-none">5 Core</span>
                 <span className="font-label-md text-label-md text-secondary uppercase font-semibold mt-1.5">
                   Engineering Alloys
                 </span>
-                <span className="font-body-sm text-body-sm text-on-surface-variant mt-0.5">SS, MS, Al, Brass &amp; Copper</span>
+                <span className="font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant mt-0.5">SS, MS, Al, Brass &amp; Copper</span>
               </div>
             </div>
           </div>
@@ -83,23 +83,23 @@ export default function HomePage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 2: PRODUCT CATEGORIES */}
-      <section className="w-full bg-surface py-space-2xl">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-md">
+      <section className="w-full bg-surface py-10 sm:py-space-xl lg:py-space-2xl">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-6 lg:mb-space-xl gap-space-md">
             <div>
               <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
                 Standard &amp; Custom Fasteners
               </span>
-              <h2 className="font-headline-xl text-headline-xl text-primary font-bold mt-1">
+              <h2 className="font-headline-xl text-[24px] leading-[32px] sm:text-[30px] lg:text-headline-xl text-primary font-bold mt-1">
                 Core Product Categories
               </h2>
             </div>
 
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-gutter lg:gap-gutter-lg">
             {/* Category 1: Industrial Screws */}
-            <div className="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+            <div className="bg-surface-container-lowest rounded-xl p-4 sm:p-space-lg shadow-sm flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between pb-space-sm mb-space-md">
                   <div className="flex items-center gap-space-xs">
@@ -149,7 +149,7 @@ export default function HomePage({ onOpenRFQ }) {
               </div>
               <Link
                 to="/products"
-                className="inline-flex items-center justify-between w-full p-space-md bg-primary hover:bg-primary-container text-on-primary rounded-lg transition-colors font-label-lg text-label-lg font-semibold"
+                className="min-h-[44px] inline-flex items-center justify-between w-full p-space-md bg-primary hover:bg-primary-container text-on-primary rounded-lg transition-colors font-label-lg text-label-lg font-semibold"
               >
                 <span>Explore Screws Catalog</span>
                 <span className="material-symbols-outlined text-[20px]">arrow_forward</span>
@@ -157,7 +157,7 @@ export default function HomePage({ onOpenRFQ }) {
             </div>
 
             {/* Category 2: Industrial Rivets */}
-            <div className="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+            <div className="bg-surface-container-lowest rounded-xl p-4 sm:p-space-lg shadow-sm flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between pb-space-sm mb-space-md">
                   <div className="flex items-center gap-space-xs">
@@ -207,7 +207,7 @@ export default function HomePage({ onOpenRFQ }) {
               </div>
               <Link
                 to="/products"
-                className="inline-flex items-center justify-between w-full p-space-md bg-primary hover:bg-primary-container text-on-primary rounded-lg transition-colors font-label-lg text-label-lg font-semibold"
+                className="min-h-[44px] inline-flex items-center justify-between w-full p-space-md bg-primary hover:bg-primary-container text-on-primary rounded-lg transition-colors font-label-lg text-label-lg font-semibold"
               >
                 <span>Explore Rivets Catalog</span>
                 <span className="material-symbols-outlined text-[20px]">arrow_forward</span>
@@ -218,17 +218,17 @@ export default function HomePage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 3: MANUFACTURING & QUALITY PROTOCOLS */}
-      <section className="w-full bg-surface-container-lowest py-space-2xl">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
+      <section className="w-full bg-surface-container-lowest py-10 sm:py-space-xl lg:py-space-2xl">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="flex flex-col gap-space-md">
               <div>
                 <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
                   In-House Infrastructure
                 </span>
-                <h2 className="font-headline-xl text-headline-xl text-primary font-bold mt-1">
+                <h2 className="font-headline-xl text-[24px] leading-[32px] sm:text-[30px] lg:text-headline-xl text-primary font-bold mt-1">
                   Manufacturing &amp; Quality Protocols
                 </h2>
-                <p className="font-body-md text-body-md text-on-surface-variant mt-space-sm leading-relaxed max-w-3xl">
+                <p className="font-body-md text-[16px] sm:text-body-md text-on-surface-variant mt-space-sm leading-relaxed max-w-3xl">
                   Our manufacturing process runs from cold press header machines to two-roll circular thread generators, with screw driver head cutting also readily available in-house.
                 </p>
               </div>
@@ -298,16 +298,16 @@ export default function HomePage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 4: MATERIALS WE WORK WITH */}
-      <section className="w-full bg-surface-container-low py-space-2xl">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
-          <div className="mb-space-xl">
+      <section className="w-full bg-surface-container-low py-10 sm:py-space-xl lg:py-space-2xl">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
+          <div className="mb-6 lg:mb-space-xl">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
               Metallurgical Range
             </span>
-            <h2 className="font-headline-xl text-headline-xl text-primary font-bold mt-1">
+            <h2 className="font-headline-xl text-[24px] leading-[32px] sm:text-[30px] lg:text-headline-xl text-primary font-bold mt-1">
               Materials We Work With
             </h2>
-            <p className="font-body-md text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
+            <p className="font-body-md text-[16px] sm:text-body-md text-on-surface-variant max-w-2xl mt-space-xs">
               Each alloy is selected for defined ductility, shear yield, corrosion behavior, and electro-conductive capabilities.
             </p>
           </div>
@@ -417,16 +417,16 @@ export default function HomePage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 5: KEY INDUSTRIES & APPLICATIONS */}
-      <section className="w-full bg-surface py-space-2xl">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
-          <div className="text-center max-w-2xl mx-auto mb-space-xl">
+      <section className="w-full bg-surface py-10 sm:py-space-xl lg:py-space-2xl">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
+          <div className="text-center max-w-2xl mx-auto mb-6 lg:mb-space-xl">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
               Applied Engineering
             </span>
-            <h2 className="font-headline-xl text-headline-xl text-primary font-bold mt-1">
+            <h2 className="font-headline-xl text-[24px] leading-[32px] sm:text-[30px] lg:text-headline-xl text-primary font-bold mt-1">
               Key Industries &amp; Applications
             </h2>
-            <p className="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+            <p className="font-body-md text-[16px] sm:text-body-md text-on-surface-variant mt-space-xs">
               Powering India&apos;s leading consumer appliance and engineering plants with high-yield fastening units.
             </p>
           </div>
@@ -526,8 +526,8 @@ export default function HomePage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 6: FINAL CALL TO ACTION */}
-      <section className="w-full bg-primary text-on-primary py-space-2xl px-margin lg:px-margin-lg">
-        <div className="max-w-[1408px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-space-xl">
+      <section className="w-full bg-primary text-on-primary py-10 sm:py-space-xl lg:py-space-2xl px-4 sm:px-margin lg:px-margin-lg">
+        <div className="max-w-[1408px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-space-lg lg:gap-space-xl">
           <div className="flex flex-col gap-space-sm max-w-2xl text-left">
             <div className="flex items-center gap-space-xs text-secondary-fixed-dim">
               <span className="material-symbols-outlined text-[20px]">precision_manufacturing</span>
@@ -535,17 +535,17 @@ export default function HomePage({ onOpenRFQ }) {
                 B2B Sourcing Partner
               </span>
             </div>
-            <h2 className="font-display-lg text-display-lg font-bold tracking-tight text-on-primary">
+            <h2 className="font-display-lg text-[26px] leading-[34px] sm:text-[34px] lg:text-display-lg font-bold tracking-tight text-on-primary">
               Ready to Source High-Yield Fasteners for Your Plant?
             </h2>
-            <p className="font-body-lg text-body-lg text-primary-fixed-dim max-w-xl">
+            <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-primary-fixed-dim max-w-xl">
               Connect with our Howrah and Kolkata engineering sales desk for quotation schedules, batch lead times, and initial sample dispatch.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md w-full lg:w-auto shrink-0">
             <Link
               to="/contact-us"
-              className="inline-flex items-center justify-center bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-lg text-label-lg px-space-xl py-3.5 rounded-lg shadow-sm transition-colors uppercase tracking-wider font-semibold text-center"
+              className="min-h-[44px] inline-flex items-center justify-center bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-lg text-label-lg px-space-xl py-3.5 rounded-lg shadow-sm transition-colors uppercase tracking-wider font-semibold text-center"
             >
               Contact Sales Desk
             </Link>
@@ -553,14 +553,14 @@ export default function HomePage({ onOpenRFQ }) {
               <button
                 type="button"
                 onClick={onOpenRFQ}
-                className="inline-flex items-center justify-center bg-primary-container hover:bg-surface-tint text-on-primary font-label-lg text-label-lg px-space-lg py-3.5 rounded-lg transition-colors uppercase tracking-wider font-semibold text-center cursor-pointer"
+                className="min-h-[44px] inline-flex items-center justify-center bg-primary-container hover:bg-surface-tint text-on-primary font-label-lg text-label-lg px-space-lg py-3.5 rounded-lg transition-colors uppercase tracking-wider font-semibold text-center cursor-pointer"
               >
                 Request Quotation
               </button>
             ) : (
               <Link
                 to="/contact-us"
-                className="inline-flex items-center justify-center bg-primary-container hover:bg-surface-tint text-on-primary font-label-lg text-label-lg px-space-lg py-3.5 rounded-lg transition-colors uppercase tracking-wider font-semibold text-center"
+                className="min-h-[44px] inline-flex items-center justify-center bg-primary-container hover:bg-surface-tint text-on-primary font-label-lg text-label-lg px-space-lg py-3.5 rounded-lg transition-colors uppercase tracking-wider font-semibold text-center"
               >
                 Request Quotation
               </Link>

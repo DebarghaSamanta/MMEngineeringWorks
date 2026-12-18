@@ -96,25 +96,25 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-primary/80 backdrop-blur-sm overflow-y-auto animate-fade-in">
-      <div className="bg-surface-container-lowest rounded-xl max-w-2xl w-full p-space-lg lg:p-space-xl shadow-2xl relative my-8">
+    <div className="fixed inset-0 z-50 flex items-start sm:items-center justify-center p-3 sm:p-4 bg-primary/80 backdrop-blur-sm overflow-y-auto animate-fade-in">
+      <div className="bg-surface-container-lowest rounded-xl max-w-2xl w-full p-4 sm:p-space-lg lg:p-space-xl shadow-2xl relative my-2 sm:my-8 max-h-[calc(100dvh-1rem)] sm:max-h-[calc(100dvh-2rem)] overflow-y-auto">
         <button
           onClick={resetAndClose}
           type="button"
-          className="absolute top-4 right-4 text-on-surface-variant hover:text-primary p-1 rounded-full hover:bg-surface-container transition-colors"
+          className="sticky sm:absolute top-2 sm:top-4 right-2 sm:right-4 float-right sm:float-none z-10 min-h-[44px] min-w-[44px] inline-flex items-center justify-center text-on-surface-variant hover:text-primary p-1 rounded-full hover:bg-surface-container transition-colors bg-surface-container-lowest/90"
           aria-label="Close Modal"
         >
           <span className="material-symbols-outlined text-[24px]">close</span>
         </button>
 
-        <div className="flex items-center gap-space-xs text-secondary font-label-sm text-label-sm uppercase tracking-widest font-bold mb-1">
+        <div className="flex items-center gap-space-xs text-secondary font-label-sm text-label-sm uppercase tracking-widest font-bold mb-1 pr-10">
           <span className="material-symbols-outlined text-[18px]">precision_manufacturing</span>
           <span>Instant Industrial RFQ Request</span>
         </div>
-        <h3 className="font-headline-lg text-headline-lg text-primary font-bold">
+        <h3 className="font-headline-lg text-[22px] leading-[30px] sm:text-headline-lg text-primary font-bold pr-10">
           Request Quotation &amp; Technical Feasibility
         </h3>
-        <p className="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-space-md">
+        <p className="font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant mt-1 mb-space-md">
           Direct inquiry to Kolkata Works engineering desk. Technical estimations generated within 24 business hours.
         </p>
 
@@ -135,7 +135,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
               <button
                 type="button"
                 onClick={resetAndClose}
-                className="bg-primary text-on-primary px-space-lg py-2 rounded-lg font-label-md text-label-md uppercase font-bold hover:bg-primary-container transition-colors"
+                className="min-h-[44px] bg-primary text-on-primary px-space-lg py-2 rounded-lg font-label-md text-label-md uppercase font-bold hover:bg-primary-container transition-colors"
               >
                 Close Window
               </button>
@@ -154,7 +154,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
                   placeholder="e.g. Rajesh Mukherjee"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] px-3 rounded bg-surface-container-low text-on-surface text-[16px] sm:text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
               <div className="flex flex-col gap-1">
@@ -167,7 +167,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
                   placeholder="e.g. Eastern Heavy Infra Ltd."
                   value={formData.company}
                   onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] px-3 rounded bg-surface-container-low text-on-surface text-[16px] sm:text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
@@ -183,7 +183,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
                   placeholder="name@company.com"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] px-3 rounded bg-surface-container-low text-on-surface text-[16px] sm:text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
               <div className="flex flex-col gap-1">
@@ -196,7 +196,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
                   placeholder="+91 98300 XXXXX"
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] px-3 rounded bg-surface-container-low text-on-surface text-[16px] sm:text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
@@ -210,7 +210,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
                   required
                   value={formData.category}
                   onChange={(e) => setFormData({ ...formData, category: e.target.value })}
-                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] px-3 rounded bg-surface-container-low text-on-surface text-[16px] sm:text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
                 >
                   <option value="screws">Industrial Screws (Machine, Socket, Sheet)</option>
                   <option value="rivets">Industrial Rivets (Solid, Semi-Tubular)</option>
@@ -226,7 +226,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
                   required
                   value={formData.material}
                   onChange={(e) => setFormData({ ...formData, material: e.target.value })}
-                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] px-3 rounded bg-surface-container-low text-on-surface text-[16px] sm:text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
                 >
                   <option value="Stainless Steel">Stainless Steel (SS 304 / SS 316 / SS 410)</option>
                   <option value="Mild Steel">Mild Steel (C1018 / Grade 8.8 / 10.9)</option>
@@ -248,7 +248,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
                   placeholder="e.g. M6 x 25mm Pan Head Phillips"
                   value={formData.specs}
                   onChange={(e) => setFormData({ ...formData, specs: e.target.value })}
-                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] px-3 rounded bg-surface-container-low text-on-surface text-[16px] sm:text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
               <div className="flex flex-col gap-1">
@@ -261,7 +261,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
                   placeholder="e.g. 25,000 pcs (Min. 5,000)"
                   value={formData.quantity}
                   onChange={(e) => setFormData({ ...formData, quantity: e.target.value })}
-                  className="w-full h-10 px-3 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
+                  className="w-full min-h-[44px] px-3 rounded bg-surface-container-low text-on-surface text-[16px] sm:text-body-sm focus:outline-none focus:ring-2 focus:ring-primary"
                 />
               </div>
             </div>
@@ -275,7 +275,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
                 placeholder="Mention plating specs, DIN standards, hardness requirements or CAD drawing availability..."
                 value={formData.notes}
                 onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-                className="w-full p-2.5 rounded bg-surface-container-low text-on-surface text-body-sm focus:outline-none focus:ring-2 focus:ring-primary resize-none"
+                className="w-full p-2.5 rounded bg-surface-container-low text-on-surface text-[16px] sm:text-body-sm focus:outline-none focus:ring-2 focus:ring-primary resize-none"
               ></textarea>
             </div>
 
@@ -310,7 +310,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
               </div>
             )}
 
-            <div className="flex items-center justify-between pt-2">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
               <span className="font-body-sm text-[12px] text-on-surface-variant flex items-center gap-1">
                 <span className="material-symbols-outlined text-[16px] text-secondary">encrypted</span>
                 Drawings protected under NDA
@@ -318,7 +318,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
               <button
                 type="submit"
                 disabled={submitting}
-                className="inline-flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-container disabled:opacity-60 disabled:cursor-not-allowed text-on-primary px-space-lg py-2.5 rounded font-label-md text-label-md uppercase tracking-wider font-semibold transition-colors shadow-sm cursor-pointer"
+                className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-container disabled:opacity-60 disabled:cursor-not-allowed text-on-primary px-space-lg py-2.5 rounded font-label-md text-label-md uppercase tracking-wider font-semibold transition-colors shadow-sm cursor-pointer"
               >
                 <span>{submitting ? 'Sending...' : 'Submit RFQ'}</span>
                 <span className="material-symbols-outlined text-[16px]">send</span>

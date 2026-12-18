@@ -25,8 +25,8 @@ export default function Header({ onOpenRFQ }) {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest border-b border-outline-variant/30">
       {/* Top Meta Bar */}
-      <div className="bg-primary text-on-primary border-b border-primary-container px-margin lg:px-margin-lg">
-        <div className="max-w-[1408px] mx-auto h-9 flex items-center justify-between font-label-sm text-label-sm tracking-wider uppercase">
+      <div className="bg-primary text-on-primary border-b border-primary-container px-4 sm:px-margin lg:px-margin-lg">
+        <div className="max-w-[1408px] mx-auto min-h-[36px] py-1 sm:py-0 sm:h-9 flex flex-wrap items-center justify-between gap-x-3 gap-y-0.5 font-label-sm text-label-sm tracking-wider uppercase">
           <div className="flex items-center gap-space-md">
             <span className="flex items-center gap-space-xs">
               <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">location_on</span>
@@ -42,22 +42,22 @@ export default function Header({ onOpenRFQ }) {
               <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">verified</span>
               ISO 9001:2015 Registered
             </span>
-            <span className="text-primary-fixed-dim font-medium">Plant Hours: 09:00 - 18:30 IST</span>
+            <span className="hidden sm:inline text-primary-fixed-dim font-medium">Plant Hours: 09:00 - 18:30 IST</span>
           </div>
         </div>
       </div>
 
       {/* Main Navigation Bar */}
-      <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg h-20 flex items-center justify-between">
-        <div className="flex items-center gap-space-lg">
-          <Link to="/" className="flex items-center gap-space-md focus:outline-none">
+      <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg h-20 flex items-center justify-between gap-2">
+        <div className="flex items-center gap-space-lg min-w-0">
+          <Link to="/" className="flex items-center gap-2.5 sm:gap-space-md focus:outline-none min-h-[44px]">
             <img
               alt="MM Engineering Works Logo"
-              className="h-8 w-auto object-contain"
+              className="h-8 w-auto object-contain shrink-0"
               src="https://lh3.googleusercontent.com/aida/AEtjO1Wttn6xvX0PRMYZ0BaBU93nsdphIfMFrssuh7qC9zk9xn3uffu_neIxY2wqe_0HKoR6rou2wVWkbgdrN0YfdarF-KuHWcsgjvIm-2g9onoqTY93d-mmiC3MDpXgFWqamACNDGSGAzoIetPpFS4HEqHqQizkZ79f7nEilbAJYV8wMpgZTj_HEQvz5LZpXfWIL8ShVXY21iZvPtVU3gUcMRmleE1LBSXpkQytUwr7q0dG"
             />
-            <div className="flex flex-col">
-              <span className="font-headline-sm text-headline-sm text-primary tracking-tight font-bold uppercase leading-none">
+            <div className="flex flex-col min-w-0">
+              <span className="font-headline-sm text-[14px] sm:text-headline-sm text-primary tracking-tight font-bold uppercase leading-none truncate">
                 MM Engineering Works
               </span>
               <span className="font-label-sm text-label-sm text-secondary tracking-widest uppercase font-semibold mt-0.5">
@@ -88,15 +88,15 @@ export default function Header({ onOpenRFQ }) {
         </nav>
 
         {/* Action Controls */}
-        <div className="flex items-center gap-space-md">
+        <div className="flex items-center gap-2 sm:gap-space-md shrink-0">
           <button
             onClick={handleQuoteClick}
             type="button"
-            className="inline-flex items-center justify-center bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-lg text-label-lg px-space-lg py-2.5 rounded-lg border border-secondary transition-colors uppercase tracking-wider font-semibold shadow-sm cursor-pointer"
+            className="hidden sm:inline-flex items-center justify-center min-h-[44px] bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-lg text-label-lg px-space-lg py-2.5 rounded-lg border border-secondary transition-colors uppercase tracking-wider font-semibold shadow-sm cursor-pointer"
           >
             Request a Quote
           </button>
-          <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0">
+          <div className="hidden sm:flex w-8 h-8 rounded-full bg-primary items-center justify-center shrink-0">
             <span className="material-symbols-outlined text-on-primary text-[18px]">person</span>
           </div>
 
@@ -104,7 +104,7 @@ export default function Header({ onOpenRFQ }) {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 text-primary hover:bg-surface-container rounded-lg focus:outline-none"
+            className="lg:hidden min-h-[44px] min-w-[44px] inline-flex items-center justify-center p-2 text-primary hover:bg-surface-container rounded-lg focus:outline-none"
             aria-label="Toggle Navigation Menu"
           >
             <span className="material-symbols-outlined text-[24px]">
@@ -116,7 +116,7 @@ export default function Header({ onOpenRFQ }) {
 
       {/* Mobile Dropdown Nav */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-surface-container-lowest border-t border-outline-variant/30 px-margin py-space-md shadow-lg animate-fade-in">
+        <div className="lg:hidden bg-surface-container-lowest border-t border-outline-variant/30 px-4 sm:px-margin py-space-md shadow-lg animate-fade-in">
           <nav className="flex flex-col gap-2">
             {navLinks.map((link) => (
               <NavLink
@@ -125,7 +125,7 @@ export default function Header({ onOpenRFQ }) {
                 end={link.path === '/'}
                 onClick={() => setMobileMenuOpen(false)}
                 className={({ isActive }) =>
-                  `px-3 py-2 rounded-lg font-label-lg text-label-lg uppercase tracking-wider transition-colors ${
+                  `min-h-[44px] flex items-center px-3 py-2 rounded-lg font-label-lg text-label-lg uppercase tracking-wider transition-colors ${
                     isActive
                       ? 'bg-primary text-on-primary font-semibold'
                       : 'text-on-surface hover:bg-surface-container'
@@ -135,6 +135,16 @@ export default function Header({ onOpenRFQ }) {
                 {link.name}
               </NavLink>
             ))}
+            <button
+              onClick={(e) => {
+                setMobileMenuOpen(false);
+                handleQuoteClick(e);
+              }}
+              type="button"
+              className="sm:hidden mt-2 w-full min-h-[44px] inline-flex items-center justify-center bg-secondary hover:bg-on-secondary-container text-on-secondary font-label-lg text-label-lg px-space-lg py-2.5 rounded-lg border border-secondary transition-colors uppercase tracking-wider font-semibold shadow-sm cursor-pointer"
+            >
+              Request a Quote
+            </button>
           </nav>
         </div>
       )}

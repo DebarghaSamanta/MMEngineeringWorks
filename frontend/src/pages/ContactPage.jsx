@@ -79,17 +79,17 @@ export default function ContactPage() {
   return (
     <div className="flex flex-col w-full">
       {/* Top Metallurgical Breadcrumb & Context Header */}
-      <section className="w-full bg-surface-container-low py-space-xl">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
+      <section className="w-full bg-surface-container-low py-8 sm:py-space-xl">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="flex flex-col gap-space-sm max-w-3xl">
             <div className="flex items-center gap-space-xs font-label-sm text-label-sm text-secondary uppercase tracking-widest">
               <span className="inline-block w-2 h-2 rounded-full bg-secondary"></span>
               <span>B2B Technical Sales • Commercial Estimation Desk</span>
             </div>
-            <h1 className="font-display-lg text-display-lg text-primary tracking-tight font-bold">
+            <h1 className="font-display-lg text-[28px] leading-[36px] sm:text-[38px] lg:text-display-lg text-primary tracking-tight font-bold">
               Let's Discuss Your Requirements
             </h1>
-            <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+            <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant leading-relaxed">
               Get in touch with MM Engineering Works for enquiries about screws, rivets and industrial fastener requirements. Direct procurement interface for tier-1 supply chains, structural engineers, and equipment manufacturers.
             </p>
           </div>
@@ -97,17 +97,17 @@ export default function ContactPage() {
       </section>
 
       {/* Main Section: Two-Column Split */}
-      <section className="w-full py-space-2xl bg-surface">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
+      <section className="w-full py-10 sm:py-space-xl lg:py-space-2xl bg-surface">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
             {/* Column A (Form - Primary Focus: 7 Cols) */}
-            <div className="lg:col-span-7 bg-surface-container-lowest p-space-lg lg:p-space-xl rounded-lg shadow-md">
+            <div className="lg:col-span-7 bg-surface-container-lowest p-4 sm:p-space-lg lg:p-space-xl rounded-lg shadow-md">
               <div className="flex items-center justify-between pb-space-md">
                 <div>
                   <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
                     RFQ Protocol • Form MM-104
                   </span>
-                  <h2 className="font-headline-lg text-headline-lg text-primary font-bold tracking-tight mt-0.5">
+                  <h2 className="font-headline-lg text-[22px] leading-[30px] sm:text-headline-lg text-primary font-bold tracking-tight mt-0.5">
                     Procurement &amp; Technical Quotation Request
                   </h2>
                 </div>
@@ -125,7 +125,7 @@ export default function ContactPage() {
                       <span className="text-secondary font-bold">*</span>
                     </label>
                     <input
-                      className="h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
+                      className="w-full min-h-[44px] h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-[16px] sm:text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
                       id="fullName"
                       name="fullName"
                       placeholder="e.g. Anirban Mukherjee"
@@ -141,7 +141,7 @@ export default function ContactPage() {
                       <span className="text-secondary font-bold">*</span>
                     </label>
                     <input
-                      className="h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
+                      className="w-full min-h-[44px] h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-[16px] sm:text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
                       id="companyName"
                       name="companyName"
                       placeholder="e.g. Eastern Heavy Industries Ltd."
@@ -161,7 +161,7 @@ export default function ContactPage() {
                       <span className="text-secondary font-bold">*</span>
                     </label>
                     <input
-                      className="h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
+                      className="w-full min-h-[44px] h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-[16px] sm:text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
                       id="email"
                       name="email"
                       placeholder="procurement@easternheavy.com"
@@ -177,7 +177,7 @@ export default function ContactPage() {
                       <span className="text-secondary font-bold">*</span>
                     </label>
                     <input
-                      className="h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
+                      className="w-full min-h-[44px] h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-[16px] sm:text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
                       id="phone"
                       name="phone"
                       placeholder="+91 98310 XXXXX"
@@ -212,7 +212,7 @@ export default function ContactPage() {
                           className="sr-only"
                         />
                         <div
-                          className={`px-space-sm py-2.5 rounded-lg text-center font-label-sm text-label-sm uppercase tracking-wider transition-all ${enquiryType === type.id
+                          className={`min-h-[44px] flex items-center justify-center px-space-sm py-2.5 rounded-lg text-center font-label-sm text-label-sm uppercase tracking-wider transition-all ${enquiryType === type.id
                             ? 'bg-primary text-on-primary font-bold shadow-sm'
                             : 'bg-surface-container text-on-surface-variant hover:bg-surface-container-high'
                             }`}
@@ -232,7 +232,7 @@ export default function ContactPage() {
                       <span className="text-secondary font-bold">*</span>
                     </label>
                     <select
-                      className="h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
+                      className="w-full min-h-[44px] h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-[16px] sm:text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
                       id="productCategory"
                       name="productCategory"
                       required
@@ -251,7 +251,7 @@ export default function ContactPage() {
                       <span className="text-secondary font-bold">*</span>
                     </label>
                     <select
-                      className="h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
+                      className="w-full min-h-[44px] h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-[16px] sm:text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
                       id="materialRequirement"
                       name="materialRequirement"
                       required
@@ -275,7 +275,7 @@ export default function ContactPage() {
                       <span className="text-secondary font-bold">*</span>
                     </label>
                     <input
-                      className="h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
+                      className="w-full min-h-[44px] h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-[16px] sm:text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
                       id="dimensions"
                       name="dimensions"
                       placeholder="e.g. M4 x 20mm Pan Head / Shank Ø 4.8mm"
@@ -291,7 +291,7 @@ export default function ContactPage() {
                       <span className="text-secondary font-bold">*</span>
                     </label>
                     <input
-                      className="h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
+                      className="w-full min-h-[44px] h-11 px-space-md bg-surface-container-low text-on-surface font-body-md text-[16px] sm:text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm"
                       id="quantity"
                       name="quantity"
                       placeholder="e.g. 25,000 units or Monthly Batch"
@@ -314,7 +314,7 @@ export default function ContactPage() {
                     </span>
                   </div>
                   <textarea
-                    className="p-space-md bg-surface-container-low text-on-surface font-body-md text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm resize-none"
+                    className="w-full p-space-md bg-surface-container-low text-on-surface font-body-md text-[16px] sm:text-body-md rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors shadow-sm resize-none"
                     id="technicalNotes"
                     name="technicalNotes"
                     placeholder="Specify head profile, thread pitch, surface finish (zinc passivation, black oxide, nickel plate), heat treatment requirements, or tensile strength thresholds..."
@@ -353,7 +353,7 @@ export default function ContactPage() {
                 {/* Submit Action & Privacy Clause */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md pt-space-xs">
                   <button
-                    className="inline-flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-container disabled:opacity-60 disabled:cursor-not-allowed text-on-primary font-label-lg text-label-lg px-space-xl py-3 rounded-lg uppercase tracking-wider font-bold transition-colors shadow-md group cursor-pointer"
+                    className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-space-xs bg-primary hover:bg-primary-container disabled:opacity-60 disabled:cursor-not-allowed text-on-primary font-label-lg text-label-lg px-space-xl py-3 rounded-lg uppercase tracking-wider font-bold transition-colors shadow-md group cursor-pointer"
                     type="submit"
                     disabled={submitting}
                   >
@@ -459,7 +459,7 @@ export default function ContactPage() {
                         Electronic Correspondence
                       </span>
                       <div className="flex flex-col font-body-sm text-body-sm text-on-surface mt-0.5">
-                        <a className="hover:text-secondary transition-colors underline decoration-outline-variant" href="https://mail.google.com/mail/?view=cm&fs=1&to=mmeworks10@gmail.com" target='_blank' rel="noopener">
+                        <a className="inline-flex items-center min-h-[44px] sm:min-h-0 break-all hover:text-secondary transition-colors underline decoration-outline-variant" href="https://mail.google.com/mail/?view=cm&fs=1&to=mmeworks10@gmail.com" target='_blank' rel="noopener">
                           mmeworks10@gmail.com
                         </a>
                       </div>
@@ -489,16 +489,16 @@ export default function ContactPage() {
         </div>
       </section>
       {/* Commitment to Business Enquiries */}
-      <section className="w-full py-space-2xl bg-surface-container-lowest">
-        <div className="max-w-[1408px] mx-auto px-margin lg:px-margin-lg">
-          <div className="flex flex-col items-center text-center max-w-2xl mx-auto pb-space-xl">
+      <section className="w-full py-10 sm:py-space-xl lg:py-space-2xl bg-surface-container-lowest">
+        <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
+          <div className="flex flex-col items-center text-center max-w-2xl mx-auto pb-6 lg:pb-space-xl">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
               Client Trust Framework
             </span>
-            <h2 className="font-headline-xl text-headline-xl text-primary font-bold tracking-tight mt-1">
+            <h2 className="font-headline-xl text-[24px] leading-[32px] sm:text-[30px] lg:text-headline-xl text-primary font-bold tracking-tight mt-1">
               Our Commercial Commitment
             </h2>
-            <p className="font-body-md text-body-md text-on-surface-variant mt-space-xs">
+            <p className="font-body-md text-[16px] sm:text-body-md text-on-surface-variant mt-space-xs">
               Engineered fasteners require precise metallurgical accountability. Every B2B engagement is anchored by three institutional operating commitments.
             </p>
           </div>
