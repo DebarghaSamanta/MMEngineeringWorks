@@ -426,6 +426,7 @@ export default function ContactPage() {
                       </span>
                       <p className="font-body-sm text-body-sm text-on-surface leading-snug mt-0.5">
                         82/1, Raja Ram Mohan Roy Road,<br />
+                        (Beside 228A, Gitanjali Apartment),<br />
                         Kolkata - 700008,<br />
                         West Bengal, India
                       </p>

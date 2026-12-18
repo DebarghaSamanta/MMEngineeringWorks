@@ -73,12 +73,14 @@ export default function Footer({ onOpenRFQ }) {
                 <span className="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">factory</span>
                 <span>
                   82/1, Raja Ram Mohan Roy Road,<br />
+                  (Beside 228A, Gitanjali Apartment),<br />
                   Kolkata - 700008, West Bengal, India
                 </span>
               </div>
               <div className="flex items-center gap-space-xs">
                 <span className="material-symbols-outlined text-[18px] text-secondary shrink-0">call</span>
                 <span>9674661021</span>
+                <span>9433293756</span>
               </div>
               <div className="flex items-center gap-space-xs">
                 <span className="material-symbols-outlined text-[18px] text-secondary shrink-0">mail</span>

@@ -32,6 +32,12 @@ const headTypesData = [
     description: 'Deep, flat-topped cylinder',
     image: makeHeadSvg('<rect x="20" y="8" width="24" height="14" rx="1.5" fill="#c5ebdd" stroke="#00251d" stroke-width="2"/>'),
   },
+  {
+    group: 'screws',
+    name: 'Washer Head',
+    description: 'Built-in wide washer flange',
+    image: makeHeadSvg('<rect x="11" y="18" width="42" height="4" rx="1" fill="#c5ebdd" stroke="#00251d" stroke-width="2"/><path d="M18 18 L18 14 Q18 9 25 9 L39 9 Q46 9 46 14 L46 18 Z" fill="#c5ebdd" stroke="#00251d" stroke-width="2" stroke-linejoin="round"/>'),
+  },
   // TODO: Confirm actual rivet head types with plant catalog
   {
     group: 'rivets',
@@ -90,19 +96,19 @@ const productsData = [
     id: 1,
     title: 'Machine Screws',
     category: 'screws',
-    materials: ['al', 'ms', 'cu', 'br'],
+    materials: ['ms', 'cu', 'br'],
     categoryLabel: 'Screws',
     standards: 'Metric • Imperial • BA',
-    alloy: 'Alloy: Aluminium • Mild Steel • Copper • Brass',
+    alloy: 'Alloy: Mild Steel • Copper • Brass',
     description:
-      'Precision cold-headed machine screws manufactured in Phillips/Round, Pan, CSK, and Cheese head formats across Imperial, Metric, and BA thread standards.',
+      'Precision cold-headed machine screws manufactured in Phillips, Round, Pan, CSK, Cheese, and Washer head formats across Imperial, Metric, and BA thread standards.',
     image: '/products/DEB_7434.JPG',
     materialName: 'Mild Steel',
     specs: [
-      { label: 'Head Formats:', value: 'Phillips / Round, Pan, CSK, Cheese' },
+      { label: 'Head Formats:', value: 'Phillips, Round, Pan, CSK, Cheese, Washer Head' },
       { label: 'Imperial Sizes:', value: '5/32", 3/16", 1/4" dia × up to 2" long' },
       { label: 'Metric & BA Sizes:', value: 'M4, M5, M6 (up to 2" long) • 2BA, 4BA' },
-      { label: 'Materials:', value: 'Aluminium, Mild Steel, Copper, Brass' },
+      { label: 'Materials:', value: 'Mild Steel, Copper, Brass' },
     ],
   },
   {
@@ -118,7 +124,7 @@ const productsData = [
     image: '/products/DEB_7437.JPG',
     materialName: 'Stainless Steel',
     specs: [
-      { label: 'Head Formats:', value: 'Phillips / Round, Pan, CSK, Cheese' },
+      { label: 'Head Formats:', value: 'Phillips, Round, Pan, CSK, Cheese, Washer Head' },
       { label: 'Metric & BA Sizes:', value: 'M4, M5, M6 (up to 2" long) • 2BA, 4BA' },
       { label: 'Imperial Sizes:', value: '5/32", 3/16", 1/4" dia × up to 2" long' },
       { label: 'Key Property:', value: 'High Corrosion & Rust Resistance' },
@@ -183,13 +189,13 @@ const productGalleryImages = [
   },
   {
     src: '/products/DEB_7413.JPG',
-    title: 'Custom Stamped & Embossed Head Rivets',
+    title: 'Car Brakeshoe Rivet',
     tag: 'Custom Rivets',
   },
   {
     src: '/products/DEB_7418.JPG',
     title: 'Precision Dome Head Rivets',
-    tag: 'Solid Rivets',
+    tag: 'Extrusion Rivet',
   },
   {
     src: '/products/DEB_7420.JPG',
@@ -207,9 +213,16 @@ const productGalleryImages = [
     tag: 'Semi-Tubular',
   },
   {
-    src: '/products/DEB_7427.JPG',
+    src: '/products/csk.png',
     title: 'CSK (Countersunk) Phillips Machine Screws',
     tag: 'Machine Screws',
+    contain: true,
+  },
+  {
+    src: '/products/image.png',
+    title: 'Washer Head Machine Screws',
+    tag: 'Machine Screws',
+    contain: true,
   },
   {
     src: '/products/DEB_7432.JPG',
@@ -274,7 +287,7 @@ export default function ProductsPage({ onOpenRFQ }) {
                   <span className="text-secondary font-bold">Cold Forging Lines</span>
                 </div>
                 <div className="flex items-baseline gap-space-sm">
-                  <span className="font-headline-lg text-headline-lg text-primary font-bold">2500kg+</span>
+                  <span className="font-headline-lg text-headline-lg text-primary font-bold">3000kg+</span>
                   <span className="font-body-sm text-body-sm text-on-surface-variant">Per Month Capacity</span>
                 </div>
                 {/* Precision Micro Sparkline (SVG) */}

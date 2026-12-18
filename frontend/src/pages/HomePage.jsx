@@ -21,7 +21,7 @@ export default function HomePage({ onOpenRFQ }) {
                   <span className="text-secondary">Built for Reliability.</span>
                 </h1>
                 <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant max-w-xl">
-                  Manufacturing quality screws and rivets in a range of materials, shapes and sizes to support heavy industrial requirements across India since 1990.
+                  Manufacturing quality screws and rivets in a range of materials, shapes and sizes to support small,medium and heavy industrial requirements across India since 1990.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-space-md pt-space-xs">
@@ -120,12 +120,12 @@ export default function HomePage({ onOpenRFQ }) {
 
                 <div className="space-y-2 mb-space-lg">
                   <div className="flex items-center justify-between gap-2 p-2 bg-surface-container rounded text-on-surface">
-                    <span className="font-label-md text-label-md font-medium">Machine Screws (Phillips/Round, Pan, CSK, Cheese)</span>
+                    <span className="font-label-md text-label-md font-medium">Machine Screws (Phillips, Round, Pan, CSK, Cheese, Washer Head)</span>
                     <span className="font-label-sm text-label-sm text-secondary font-semibold shrink-0">Up to 2&quot; Long</span>
                   </div>
                   <div className="flex items-center justify-between gap-2 p-2 bg-surface-container rounded text-on-surface">
                     <span className="font-label-md text-label-md font-medium">Imperial, Metric &amp; BA Sizes</span>
-                    <span className="font-label-sm text-label-sm text-secondary font-semibold shrink-0">5/32&quot;, 3/16&quot;, 1/4&quot; • M4–M6 • 2BA, 4BA</span>
+                    <span className="font-label-sm text-label-sm text-secondary font-semibold shrink-0">5/32&quot;, 3/16&quot;, 1/4&quot; • M4, M5, M6 • 2BA, 4BA</span>
                   </div>
                   <div className="flex items-center justify-between gap-2 p-2 bg-surface-container rounded text-on-surface">
                     <span className="font-label-md text-label-md font-medium">Stainless Steel Screw Fasteners</span>
@@ -133,9 +133,7 @@ export default function HomePage({ onOpenRFQ }) {
                   </div>
                 </div>
                 <div className="flex flex-wrap gap-1.5 mb-space-lg">
-                  <span className="px-2 py-1 bg-surface-container-high text-primary font-label-sm text-label-sm rounded">
-                    Aluminium
-                  </span>
+
                   <span className="px-2 py-1 bg-surface-container-high text-primary font-label-sm text-label-sm rounded">
                     Mild Steel
                   </span>
@@ -178,12 +176,12 @@ export default function HomePage({ onOpenRFQ }) {
 
                 <div className="space-y-2 mb-space-lg">
                   <div className="flex items-center justify-between gap-2 p-2 bg-surface-container rounded text-on-surface">
-                    <span className="font-label-md text-label-md font-medium">Rivets (Round/Dome, Pan, CSK, Cheese Head)</span>
+                    <span className="font-label-md text-label-md font-medium">Rivets (Round , Dome, Pan, CSK, Cheese Head)</span>
                     <span className="font-label-sm text-label-sm text-secondary font-semibold shrink-0">Premium Fastening</span>
                   </div>
                   <div className="flex items-center justify-between gap-2 p-2 bg-surface-container rounded text-on-surface">
                     <span className="font-label-md text-label-md font-medium">Semi-Tubular Rivets</span>
-                    <span className="font-label-sm text-label-sm text-secondary font-semibold shrink-0">DIN 7339</span>
+
                   </div>
                   <div className="flex items-center justify-between gap-2 p-2 bg-surface-container rounded text-on-surface">
                     <span className="font-label-md text-label-md font-medium">Protective Surface Plating</span>
@@ -221,78 +219,65 @@ export default function HomePage({ onOpenRFQ }) {
       <section className="w-full bg-surface-container-lowest py-10 sm:py-space-xl lg:py-space-2xl">
         <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="flex flex-col gap-space-md">
-              <div>
-                <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
-                  In-House Infrastructure
-                </span>
-                <h2 className="font-headline-xl text-[24px] leading-[32px] sm:text-[30px] lg:text-headline-xl text-primary font-bold mt-1">
-                  Manufacturing &amp; Quality Protocols
-                </h2>
-                <p className="font-body-md text-[16px] sm:text-body-md text-on-surface-variant mt-space-sm leading-relaxed max-w-3xl">
-                  Our manufacturing process runs from cold press header machines to two-roll circular thread generators, with screw driver head cutting also readily available in-house.
-                </p>
-              </div>
+            <div>
+              <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
+                In-House Infrastructure
+              </span>
+              <h2 className="font-headline-xl text-[24px] leading-[32px] sm:text-[30px] lg:text-headline-xl text-primary font-bold mt-1">
+                Manufacturing &amp; Quality Protocols
+              </h2>
+              <p className="font-body-md text-[16px] sm:text-body-md text-on-surface-variant mt-space-sm leading-relaxed max-w-3xl">
+                Our manufacturing process runs from cold press header machines to two-roll circular thread generators, with screw driver head cutting also readily available in-house.
+              </p>
+            </div>
 
-              {/* Rigorous Inspection Sequence Callout Box */}
-              <div className="bg-surface-container p-space-md rounded-lg flex flex-col gap-space-sm">
-                <div className="flex items-center gap-space-xs text-primary font-bold font-headline-sm">
-                  <span className="material-symbols-outlined text-secondary">verified_user</span>
-                  <span>Rigorous Inspection Sequence</span>
+
+            {/* 4 Infrastructure Capabilities Grid */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md pt-space-xs">
+              {/* Cap 1 */}
+              <div className="p-space-md bg-surface-container-low rounded-lg flex flex-col gap-space-xs">
+                <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
+                  <span className="material-symbols-outlined text-[18px]">build</span>
                 </div>
+                <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Cold Heading Bay</h4>
                 <p className="font-body-sm text-body-sm text-on-surface-variant">
-                  Every production lot undergoes initial sample approval, in-process hourly gauging, and final AQL sampling for tensile failure limits and plating thickness.
+                  High-speed 1-die 2-blow and multi-station cold heading machinery enabling cold wire head upsetting without material fracture.
                 </p>
-                <div className="flex items-center gap-2 pt-1 font-label-sm text-label-sm text-secondary font-semibold">
-                  <span>Calibration Reports Provided with Bulk Orders</span>
-                </div>
               </div>
 
-              {/* 4 Infrastructure Capabilities Grid */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md pt-space-xs">
-                {/* Cap 1 */}
-                <div className="p-space-md bg-surface-container-low rounded-lg flex flex-col gap-space-xs">
-                  <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
-                    <span className="material-symbols-outlined text-[18px]">build</span>
-                  </div>
-                  <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Cold Heading Bay</h4>
-                  <p className="font-body-sm text-body-sm text-on-surface-variant">
-                    High-speed 1-die 2-blow and multi-station cold heading machinery enabling cold wire head upsetting without material fracture.
-                  </p>
+              {/* Cap 2 */}
+              <div className="p-space-md bg-surface-container-low rounded-lg flex flex-col gap-space-xs">
+                <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
+                  <span className="material-symbols-outlined text-[18px]">rotate_right</span>
                 </div>
-
-                {/* Cap 2 */}
-                <div className="p-space-md bg-surface-container-low rounded-lg flex flex-col gap-space-xs">
-                  <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
-                    <span className="material-symbols-outlined text-[18px]">rotate_right</span>
-                  </div>
-                  <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Thread Rolling Units</h4>
-                  <p className="font-body-sm text-body-sm text-on-surface-variant">
-                    Reciprocating flat die and rotary thread rollers that press metallurgical fibers into uninterrupted helical profiles.
-                  </p>
-                </div>
-
-                {/* Cap 3 */}
-                <div className="p-space-md bg-surface-container-low rounded-lg flex flex-col gap-space-xs">
-                  <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
-                    <span className="material-symbols-outlined text-[18px]">layers</span>
-                  </div>
-                  <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Zinc &amp; Brass Plating</h4>
-                  <p className="font-body-sm text-body-sm text-on-surface-variant">
-                    Protective plating in zinc and brass coating to preserve the metallic shine, prevent oxidation, and increase the working life of rivets and fasteners.
-                  </p>
-                </div>
-
-                {/* Cap 4 */}
-                <div className="p-space-md bg-surface-container-low rounded-lg flex flex-col gap-space-xs">
-                  <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
-                    <span className="material-symbols-outlined text-[18px]">heat_pump</span>
-                  </div>
-                  <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Annealing &amp; Stress Relief</h4>
-                  <p className="font-body-sm text-body-sm text-on-surface-variant">
-                    Controlled atmosphere heat treatment to maintain uniform rivet head malleability during downstream assembly impact.
-                  </p>
-                </div>
+                <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Thread Rolling Units</h4>
+                <p className="font-body-sm text-body-sm text-on-surface-variant">
+                  Reciprocating flat die and rotary thread rollers that press metallurgical fibers into uninterrupted helical profiles.
+                </p>
               </div>
+
+              {/* Cap 3 */}
+              <div className="p-space-md bg-surface-container-low rounded-lg flex flex-col gap-space-xs">
+                <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
+                  <span className="material-symbols-outlined text-[18px]">layers</span>
+                </div>
+                <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Zinc &amp; Nickel Plating</h4>
+                <p className="font-body-sm text-body-sm text-on-surface-variant">
+                  Protective plating in zinc and Nickel coating to preserve the metallic shine, prevent oxidation, and increase the working life of rivets and fasteners.
+                </p>
+              </div>
+
+              {/* Cap 4 */}
+              <div className="p-space-md bg-surface-container-low rounded-lg flex flex-col gap-space-xs">
+                <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
+                  <span className="material-symbols-outlined text-[18px]">heat_pump</span>
+                </div>
+                <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Annealing &amp; Stress Relief</h4>
+                <p className="font-body-sm text-body-sm text-on-surface-variant">
+                  Controlled atmosphere heat treatment to maintain uniform rivet head malleability during downstream assembly impact.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -327,10 +312,6 @@ export default function HomePage({ onOpenRFQ }) {
                   Exceptional resistance against atmospheric and marine corrosion. Non-galling and suitable for clean environments and chemical hardware.
                 </p>
               </div>
-              <div className="mt-space-md pt-space-xs bg-surface-container-low p-2 rounded text-on-surface">
-                <span className="font-label-sm text-label-sm uppercase text-on-surface-variant block">Finish</span>
-                <span className="font-body-sm text-body-sm font-semibold">Passivated • Bright</span>
-              </div>
             </div>
 
             {/* 2. Mild Steel */}
@@ -346,10 +327,6 @@ export default function HomePage({ onOpenRFQ }) {
                 <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
                   High tensile strength structural fastener base. Dependable cold-forming characteristics for heavy joint clamping loads.
                 </p>
-              </div>
-              <div className="mt-space-md pt-space-xs bg-surface-container-low p-2 rounded text-on-surface">
-                <span className="font-label-sm text-label-sm uppercase text-on-surface-variant block">Coating</span>
-                <span className="font-body-sm text-body-sm font-semibold">Zinc Plated • Black Oxide</span>
               </div>
             </div>
 
@@ -367,10 +344,6 @@ export default function HomePage({ onOpenRFQ }) {
                   Ultra lightweight and malleable for fast deformation clinching without crack propagation. Ideal for fan blade hubs and aerospace panels.
                 </p>
               </div>
-              <div className="mt-space-md pt-space-xs bg-surface-container-low p-2 rounded text-on-surface">
-                <span className="font-label-sm text-label-sm uppercase text-on-surface-variant block">Property</span>
-                <span className="font-body-sm text-body-sm font-semibold">Thermal Conductive</span>
-              </div>
             </div>
 
             {/* 4. Copper */}
@@ -387,10 +360,6 @@ export default function HomePage({ onOpenRFQ }) {
                   Premier electrical conductivity and non-magnetic operation. Essential for switchgear, grounding busbars, and heating elements.
                 </p>
               </div>
-              <div className="mt-space-md pt-space-xs bg-surface-container-low p-2 rounded text-on-surface">
-                <span className="font-label-sm text-label-sm uppercase text-on-surface-variant block">Application</span>
-                <span className="font-body-sm text-body-sm font-semibold">Zero Sparks • Grounding</span>
-              </div>
             </div>
 
             {/* 5. Brass */}
@@ -406,10 +375,6 @@ export default function HomePage({ onOpenRFQ }) {
                 <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
                   Low friction index, non-sparking, and visually aesthetic. Extensively machined into terminal blocks, panel mounts, and water fittings.
                 </p>
-              </div>
-              <div className="mt-space-md pt-space-xs bg-surface-container-low p-2 rounded text-on-surface">
-                <span className="font-label-sm text-label-sm uppercase text-on-surface-variant block">Tolerance</span>
-                <span className="font-body-sm text-body-sm font-semibold">Fine Lathe Turned</span>
               </div>
             </div>
           </div>
@@ -444,7 +409,7 @@ export default function HomePage({ onOpenRFQ }) {
                 <ul className="space-y-2 text-on-surface font-body-sm text-body-sm">
                   <li className="flex items-start gap-2">
                     <span className="material-symbols-outlined text-secondary text-[16px] mt-0.5 shrink-0">check_circle</span>
-                    <span>Machine screws (Pan, CSK, Cheese, Phillips/Round) in Mild Steel and Aluminium up to 2&quot; long.</span>
+                    <span>Machine screws (Pan, CSK, Cheese, Phillips, Round, Washer Head) in Mild Steel up to 2&quot; long.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="material-symbols-outlined text-secondary text-[16px] mt-0.5 shrink-0">check_circle</span>

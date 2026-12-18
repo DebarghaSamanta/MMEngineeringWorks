@@ -54,7 +54,7 @@ export default function Header({ onOpenRFQ }) {
             <img
               alt="MM Engineering Works Logo"
               className="h-8 w-auto object-contain shrink-0"
-              src="https://lh3.googleusercontent.com/aida/AEtjO1Wttn6xvX0PRMYZ0BaBU93nsdphIfMFrssuh7qC9zk9xn3uffu_neIxY2wqe_0HKoR6rou2wVWkbgdrN0YfdarF-KuHWcsgjvIm-2g9onoqTY93d-mmiC3MDpXgFWqamACNDGSGAzoIetPpFS4HEqHqQizkZ79f7nEilbAJYV8wMpgZTj_HEQvz5LZpXfWIL8ShVXY21iZvPtVU3gUcMRmleE1LBSXpkQytUwr7q0dG"
+              src="/logo.png"
             />
             <div className="flex flex-col min-w-0">
               <span className="font-headline-sm text-[14px] sm:text-headline-sm text-primary tracking-tight font-bold uppercase leading-none truncate">
