@@ -4,7 +4,7 @@ export default function HomePage({ onOpenRFQ }) {
   return (
     <div className="flex flex-col w-full">
       {/* SECTION 1: HERO */}
-      <section className="w-full bg-surface py-10 sm:py-space-xl lg:py-space-2xl">
+      <section className="w-full bg-surface py-6 sm:py-8 lg:py-10">
         <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
             {/* Text Column */}
@@ -12,16 +12,16 @@ export default function HomePage({ onOpenRFQ }) {
               <div className="inline-flex items-center gap-space-xs px-space-sm py-1 bg-surface-container-high w-fit rounded">
                 <span className="w-2 h-2 rounded-full bg-secondary"></span>
                 <span className="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">
-                  Industrial Fastener Foundry • Kolkata
+                  M.M Engineering Works • Kolkata Since 1990
                 </span>
               </div>
               <div className="flex flex-col gap-space-sm">
                 <h1 className="font-display-lg text-[30px] leading-[38px] sm:text-[38px] sm:leading-[46px] lg:text-display-lg text-primary tracking-tight font-bold">
-                  Precision Fasteners.<br />
-                  <span className="text-secondary">Built for Reliability.</span>
+                  Precision Screws &amp; Rivets.<br />
+                  <span className="text-secondary">Engineered for Every Scale.</span>
                 </h1>
-                <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant max-w-xl">
-                  Manufacturing quality screws and rivets in a range of materials, shapes and sizes to support small,medium and heavy industrial requirements across India since 1990.
+                <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant max-w-2xl">
+                  From small custom lots to high-volume OEM production, M.M Engineering Works manufactures varied sizes on demand using quality-tested wires, Punjab-sourced precision dies, and supreme protective oils—backed by fast delivery across states.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-space-md pt-space-xs">
@@ -53,6 +53,42 @@ export default function HomePage({ onOpenRFQ }) {
             </div>
           </div>
 
+          {/* Key Manufacturing Advantages Grid */}
+          <div className="mt-8 lg:mt-space-xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="bg-primary text-on-primary rounded-xl p-5 shadow-sm flex flex-col gap-2">
+              <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary-fixed-dim font-bold">
+                Sizes &amp; Quantities
+              </span>
+              <p className="font-body-sm text-[15px] leading-relaxed text-on-primary/95">
+                Varied sizes available on demand across Metric, Imperial &amp; BA—supporting both small batches and huge bulk orders.
+              </p>
+            </div>
+            <div className="bg-secondary text-on-secondary rounded-xl p-5 shadow-sm flex flex-col gap-2">
+              <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary-fixed font-bold">
+                Multi-State Dispatch
+              </span>
+              <p className="font-body-sm text-[15px] leading-relaxed text-on-secondary/95">
+                Fast, reliable delivery across states so OEMs and industrial plants receive their fasteners right on schedule.
+              </p>
+            </div>
+            <div className="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/30 flex flex-col gap-2">
+              <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
+                Wires &amp; Punjab Dies
+              </span>
+              <p className="font-body-sm text-[15px] leading-relaxed text-on-surface-variant">
+                Manufactured with quality-tested wires and high-precision dies sourced from Punjab for sharp threads and uniform heads.
+              </p>
+            </div>
+            <div className="bg-surface-container-lowest rounded-xl p-5 shadow-sm border border-outline-variant/30 flex flex-col gap-2">
+              <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
+                2+ Year Rust Shield
+              </span>
+              <p className="font-body-sm text-[15px] leading-relaxed text-on-surface-variant">
+                Treated with supreme-quality industrial oils that prevent rust for at least 2 years when stored away from rain, with both plated and non-plated versions available on customer demand.
+              </p>
+            </div>
+          </div>
+
           {/* Trust Metrics Strip */}
           <div className="mt-8 lg:mt-space-xl bg-surface-container-low rounded-xl px-4 sm:px-space-lg py-5 lg:py-space-lg shadow-sm border border-outline-variant/30">
             <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-outline-variant/30">
@@ -75,7 +111,7 @@ export default function HomePage({ onOpenRFQ }) {
                 <span className="font-label-md text-label-md text-secondary uppercase font-semibold mt-1.5">
                   Engineering Alloys
                 </span>
-                <span className="font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant mt-0.5">SS, MS, Al, Brass &amp; Copper</span>
+                <span className="font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant mt-0.5">Stainless Steel, Mild Steel, Aluminium, Brass &amp; Copper</span>
               </div>
             </div>
           </div>
@@ -83,7 +119,7 @@ export default function HomePage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 2: PRODUCT CATEGORIES */}
-      <section className="w-full bg-surface py-10 sm:py-space-xl lg:py-space-2xl">
+      <section className="w-full bg-surface py-6 sm:py-8 lg:py-10">
         <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-6 lg:mb-space-xl gap-space-md">
             <div>
@@ -185,7 +221,7 @@ export default function HomePage({ onOpenRFQ }) {
                   </div>
                   <div className="flex items-center justify-between gap-2 p-2 bg-surface-container rounded text-on-surface">
                     <span className="font-label-md text-label-md font-medium">Protective Surface Plating</span>
-                    <span className="font-label-sm text-label-sm text-secondary font-semibold shrink-0">Zinc &amp; Brass Coated</span>
+                    <span className="font-label-sm text-label-sm text-secondary font-semibold shrink-0">Zinc &amp; Nickel Coated</span>
                   </div>
                 </div>
                 <div className="flex flex-wrap gap-1.5 mb-space-lg">
@@ -216,7 +252,7 @@ export default function HomePage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 3: MANUFACTURING & QUALITY PROTOCOLS */}
-      <section className="w-full bg-surface-container-lowest py-10 sm:py-space-xl lg:py-space-2xl">
+      <section className="w-full bg-surface-container-lowest py-6 sm:py-8 lg:py-10">
         <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="flex flex-col gap-space-md">
             <div>
@@ -227,7 +263,7 @@ export default function HomePage({ onOpenRFQ }) {
                 Manufacturing &amp; Quality Protocols
               </h2>
               <p className="font-body-md text-[16px] sm:text-body-md text-on-surface-variant mt-space-sm leading-relaxed max-w-3xl">
-                Our manufacturing process runs from cold press header machines to two-roll circular thread generators, with screw driver head cutting also readily available in-house.
+                Our manufacturing process runs from cold press header machines to two-roll flat thread generators, with screw driver head cutting also readily available in-house.
               </p>
             </div>
 
@@ -239,7 +275,7 @@ export default function HomePage({ onOpenRFQ }) {
                 <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
                   <span className="material-symbols-outlined text-[18px]">build</span>
                 </div>
-                <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Cold Heading Bay</h4>
+                <h3 className="font-headline-sm text-headline-sm text-primary font-bold">Cold Heading Bay</h3>
                 <p className="font-body-sm text-body-sm text-on-surface-variant">
                   High-speed 1-die 2-blow and multi-station cold heading machinery enabling cold wire head upsetting without material fracture.
                 </p>
@@ -250,9 +286,9 @@ export default function HomePage({ onOpenRFQ }) {
                 <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
                   <span className="material-symbols-outlined text-[18px]">rotate_right</span>
                 </div>
-                <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Thread Rolling Units</h4>
+                <h3 className="font-headline-sm text-headline-sm text-primary font-bold">Thread Rolling Units</h3>
                 <p className="font-body-sm text-body-sm text-on-surface-variant">
-                  Reciprocating flat die and rotary thread rollers that press metallurgical fibers into uninterrupted helical profiles.
+                  Reciprocating flat die that press metallurgical fibers into uninterrupted helical profiles.
                 </p>
               </div>
 
@@ -261,7 +297,7 @@ export default function HomePage({ onOpenRFQ }) {
                 <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
                   <span className="material-symbols-outlined text-[18px]">layers</span>
                 </div>
-                <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Zinc &amp; Nickel Plating</h4>
+                <h3 className="font-headline-sm text-headline-sm text-primary font-bold">Zinc &amp; Nickel Plating</h3>
                 <p className="font-body-sm text-body-sm text-on-surface-variant">
                   Protective plating in zinc and Nickel coating to preserve the metallic shine, prevent oxidation, and increase the working life of rivets and fasteners.
                 </p>
@@ -272,7 +308,7 @@ export default function HomePage({ onOpenRFQ }) {
                 <div className="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center mb-1">
                   <span className="material-symbols-outlined text-[18px]">heat_pump</span>
                 </div>
-                <h4 className="font-headline-sm text-headline-sm text-primary font-bold">Annealing &amp; Stress Relief</h4>
+                <h3 className="font-headline-sm text-headline-sm text-primary font-bold">Annealing &amp; Stress Relief</h3>
                 <p className="font-body-sm text-body-sm text-on-surface-variant">
                   Controlled atmosphere heat treatment to maintain uniform rivet head malleability during downstream assembly impact.
                 </p>
@@ -283,7 +319,7 @@ export default function HomePage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 4: MATERIALS WE WORK WITH */}
-      <section className="w-full bg-surface-container-low py-10 sm:py-space-xl lg:py-space-2xl">
+      <section className="w-full bg-surface-container-low py-6 sm:py-8 lg:py-10">
         <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="mb-6 lg:mb-space-xl">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
@@ -382,7 +418,7 @@ export default function HomePage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 5: KEY INDUSTRIES & APPLICATIONS */}
-      <section className="w-full bg-surface py-10 sm:py-space-xl lg:py-space-2xl">
+      <section className="w-full bg-surface py-6 sm:py-8 lg:py-10">
         <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
           <div className="text-center max-w-2xl mx-auto mb-6 lg:mb-space-xl">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
@@ -491,7 +527,7 @@ export default function HomePage({ onOpenRFQ }) {
       </section>
 
       {/* SECTION 6: FINAL CALL TO ACTION */}
-      <section className="w-full bg-primary text-on-primary py-10 sm:py-space-xl lg:py-space-2xl px-4 sm:px-margin lg:px-margin-lg">
+      <section className="w-full bg-primary text-on-primary py-8 sm:py-10 lg:py-12 px-4 sm:px-margin lg:px-margin-lg">
         <div className="max-w-[1408px] mx-auto flex flex-col lg:flex-row items-center justify-between gap-space-lg lg:gap-space-xl">
           <div className="flex flex-col gap-space-sm max-w-2xl text-left">
             <div className="flex items-center gap-space-xs text-secondary-fixed-dim">
@@ -504,7 +540,7 @@ export default function HomePage({ onOpenRFQ }) {
               Ready to Source High-Yield Fasteners for Your Plant?
             </h2>
             <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-primary-fixed-dim max-w-xl">
-              Connect with our Howrah and Kolkata engineering sales desk for quotation schedules, batch lead times, and initial sample dispatch.
+              Connect with our Kolkata engineering sales desk for quotation schedules, batch lead times, and initial sample dispatch.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md w-full lg:w-auto shrink-0">

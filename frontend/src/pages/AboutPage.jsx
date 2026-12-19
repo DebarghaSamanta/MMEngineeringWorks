@@ -15,7 +15,7 @@ export default function AboutPage({ onOpenRFQ }) {
               Engineering Precision Fasteners Since 1990
             </h1>
             <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant leading-relaxed">
-              Based in the industrial manufacturing heartland of Kolkata, MM Engineering Works has spent over three decades manufacturing high-tensile screws, cold-forged rivets, and custom structural fasteners for India&apos;s leading electrical, appliance, and heavy industrial original equipment manufacturers.
+              Based in the industrial manufacturing heartland of Kolkata, M.M Engineering Works has spent over three decades manufacturing high-tensile screws, cold-forged rivets, and custom structural fasteners for India&apos;s leading electrical, appliance, and heavy industrial original equipment manufacturers.
             </p>
           </div>
 
@@ -73,7 +73,7 @@ export default function AboutPage({ onOpenRFQ }) {
               </h2>
 
               <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant leading-relaxed">
-                MM Engineering Works was established in 1990 with a single cold-heading line and a resolute philosophy: uncompromising metallurgical precision. In the decades since, we have steadily expanded our production footprint across the Kolkata industrial manufacturing belt, introducing multi-station cold-formers, automatic rotary thread rollers, optical shadow-graph inspection stations, and precision annealing furnaces.
+                M.M Engineering Works was established in 1990 with a single cold-heading line and a resolute philosophy: uncompromising metallurgical precision. In the decades since, we have steadily expanded our production footprint across the Kolkata industrial manufacturing belt, introducing multi-station cold-formers, automatic rotary thread rollers, optical shadow-graph inspection stations, and precision annealing furnaces.
               </p>
 
               <p className="font-body-md text-[16px] leading-[25px] sm:text-body-md text-on-surface-variant leading-relaxed">
@@ -204,7 +204,7 @@ export default function AboutPage({ onOpenRFQ }) {
                   </span>
                 </div>
                 <blockquote className="font-headline-sm text-headline-sm text-on-surface font-normal italic leading-relaxed text-balance">
-                  &ldquo;We have sourced mild steel and brass screws from MM Engineering Works for our fan assembly line over the past eight years. Their dimensional consistency has minimized assembly downtime significantly.&rdquo;
+                  &ldquo;We have sourced mild steel and brass screws from M.M Engineering Works for our fan assembly line over the past eight years. Their dimensional consistency has minimized assembly downtime significantly.&rdquo;
                 </blockquote>
               </div>
               <div className="pt-space-md border-t border-outline-variant/30 flex items-start gap-space-md bg-surface-container-lowest">

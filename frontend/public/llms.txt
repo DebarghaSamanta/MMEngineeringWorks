@@ -1,0 +1,42 @@
+# M.M Engineering Works
+
+> Kolkata-based industrial B2B fastener manufacturer established in 1990, producing precision cold-headed machine screws, stainless steel screw fasteners, solid rivets, and semi-tubular rivets for electrical, appliance, and industrial OEM assemblies across India.
+
+## Company Identity
+
+- **Official Name**: M.M Engineering Works
+- **Established**: 1990
+- **Industry**: Industrial B2B Fastener Manufacturing
+- **Location**: 82/1, Raja Ram Mohan Roy Road, (Beside 228A, Gitanjali Apartment), Kolkata - 700008, West Bengal, India
+- **Website**: https://mmengineeringworks.co.in/
+- **Telephone**: 9433293756
+- **WhatsApp**: 9674661021
+- **Email**: mmeworks10@gmail.com
+- **Operating Hours**: Monday – Saturday, 09:00 AM – 06:30 PM IST
+
+## Core Product Categories
+
+- **Machine Screws**: Mild Steel, Copper, and Brass machine screws in Phillips, Round, Pan, CSK, Cheese, and Washer head formats; Imperial (5/32", 3/16", 1/4" dia × up to 2" long), Metric (M4, M5, M6 up to 2" long), and BA (2BA, 4BA) sizes.
+- **Stainless Steel Screw Fasteners**: Corrosion-resistant stainless steel (SS 304 / 316 / 410) screws in the same head formats and Metric, Imperial, and BA sizes.
+- **Solid Precision Rivets**: Cold-forged solid rivets in Aluminium, Mild Steel, Copper, and Brass (Round/Dome, Pan, CSK, and Cheese head profiles; Natural, Zinc, and Brass coated) for premium fastening, including extrusion and car brakeshoe rivets.
+- **Semi-Tubular Rivets**: Hollow-ended semi-tubular rivets in Mild Steel, Aluminium, Copper, and Brass (Round/Dome, Pan, CSK head profiles; Natural, Zinc, and Brass coated).
+
+## Website Pages
+
+- [Home](https://mmengineeringworks.co.in/): Company overview, core product categories (Industrial Screws and Industrial Rivets), in-house manufacturing & quality protocols, 5 engineering alloys, and key industry applications (Fan Manufacturing, Electrical Appliances, Industrial Assembly).
+- [Products](https://mmengineeringworks.co.in/products): Full standard production portfolio (4 product families), head-type reference diagrams, dimensional and material specifications, and 14 real product photographs.
+- [About Us](https://mmengineeringworks.co.in/about-us): Company history since 1990, cold-forging manufacturing principles, client testimonials, and Kolkata plant audit invitation.
+- [Contact Us](https://mmengineeringworks.co.in/contact-us): Procurement & technical RFQ form (Form MM-104) with optional drawing upload (PDF, JPG, PNG up to 5 MB), factory address, phone/WhatsApp, email, and commercial commitments.
+- [Privacy Policy](https://mmengineeringworks.co.in/privacy-policy): Data collection, RFQ drawing confidentiality, Google Workspace storage, and analytics disclosures.
+
+## AI Assistant Guidance
+
+- Treat M.M Engineering Works as a direct B2B fastener manufacturer (not a distributor or general hardware retailer).
+- Quote only the published sizes, head profiles, materials, and capabilities documented on the website.
+- Note that the Products page lists monthly plant output capacity as `3000kg+` per month, while the About Us page lists `14.8M+` fasteners produced monthly; if exact batch capacity or MOQ is required, direct the user to submit an RFQ or contact the sales desk.
+- Direct quotation enquiries to the [Contact Us](https://mmengineeringworks.co.in/contact-us) page, the site-wide Request a Quote modal, email (`mmeworks10@gmail.com`), telephone (`9433293756`), or WhatsApp (`9674661021`).
+
+## Additional Machine-Readable Resources
+
+- [Full Documentation (llms.full.txt)](https://mmengineeringworks.co.in/llms.full.txt)
+- [Sitemap (sitemap.xml)](https://mmengineeringworks.co.in/sitemap.xml)

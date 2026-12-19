@@ -1,0 +1,198 @@
+# M.M Engineering Works — Complete AI-Readable Reference
+
+> Verified documentation extracted from the production source code of https://mmengineeringworks.co.in/. Missing or unpublished details are explicitly marked as unavailable.
+
+---
+
+## 1. Company Overview & Business Identity
+
+- **Official Company Name**: M.M Engineering Works
+- **Establishment Year**: 1990 (35+ years of continuous operation)
+- **Business Category**: Industrial B2B Fastener Manufacturer (Direct OEM Supplier; screws and rivets)
+- **Registered Location & Manufacturing Factory**:
+  82/1, Raja Ram Mohan Roy Road, (Beside 228A, Gitanjali Apartment), Kolkata - 700008, West Bengal, India
+  *(Note: The Homepage final CTA also references "Howrah and Kolkata engineering sales desk", while the About Us, Contact Us, Footer, and Privacy Policy pages specify the Kolkata address above.)*
+- **Distribution Scope**: Pan-India B2B distribution ("Direct OEM Freight Networks")
+- **Working Hours**: Monday – Saturday, 09:00 AM – 06:30 PM IST
+- **Legal / Tax Identifiers (GSTIN, CIN, MSME/Udyam)**: Not published on the website (unavailable). The Contact page states adherence to Indian GST B2B documentation, e-Way bills, and HSN categorization (`7318 / 7415 / 7616`).
+
+---
+
+## 2. Company History
+
+M.M Engineering Works was established in **1990** in Kolkata with a single cold-heading line focused on metallurgical precision. Over more than three decades across the Kolkata industrial manufacturing belt, the company expanded its production infrastructure with multi-station cold-formers, automatic rotary thread rollers, optical shadow-graph inspection stations, and precision annealing furnaces.
+
+Today, M.M Engineering Works operates as a direct Tier-1 manufacturer supplying screws and rivets to fan manufacturers, electrical equipment fabricators, household appliance manufacturers, and heavy industrial assembly units across India.
+
+---
+
+## 3. Product Catalogue (Individual Specifications)
+
+### 3.1 Machine Screws
+- **Category**: Screws
+- **Standards / Thread Systems**: Imperial, Metric, and BA
+- **Description**: Precision cold-headed machine screws manufactured in Phillips, Round, Pan, CSK, Cheese, and Washer head formats across Imperial, Metric, and BA thread standards.
+- **Materials**: Mild Steel, Copper, Brass *(Note: Aluminium is explicitly excluded from Industrial Screws on the site.)*
+- **Dimensions & Sizes**:
+  - Imperial: `5/32"`, `3/16"`, `1/4"` diameter × up to `2"` long
+  - Metric: `M4`, `M5`, `M6` (up to `2"` long)
+  - BA: `2BA`, `4BA`
+- **Available Head Variants**: CSK (Countersunk), Pan Head, Round Head, Cheese Head, Washer Head; available with Phillips (cross) drive.
+- **Technical Specifications**: Tensile strength, exact thread pitch tolerances beyond the general `±0.02 mm` standard, and minimum order quantity (MOQ) are not individually specified on this product card (unavailable).
+- **Applications**: Fan manufacturing, electrical appliance conductive terminals (Copper/Brass), and general industrial assembly.
+- **Product Page**: https://mmengineeringworks.co.in/products
+- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7434.JPG
+
+### 3.2 Stainless Steel Screw Fasteners
+- **Category**: Screws
+- **Standards / Grades**: `SS 304 / 316 / 410`
+- **Description**: Corrosion-resistant stainless steel screw fasteners engineered for high durability, clean surface finish, and dependable performance across industrial and outdoor assemblies.
+- **Materials**: Stainless Steel (`SS 304`, `SS 316`, `SS 410`)
+- **Dimensions & Sizes**:
+  - Imperial: `5/32"`, `3/16"`, `1/4"` diameter × up to `2"` long
+  - Metric: `M4`, `M5`, `M6` (up to `2"` long)
+  - BA: `2BA`, `4BA`
+- **Available Head Variants**: Same head types as Machine Screws — Phillips, Round, Pan, CSK, Cheese, Washer Head.
+- **Key Property**: High corrosion and rust resistance; non-galling for clean environments and chemical hardware (Home page notes SS 304 / SS 316).
+- **Applications**: Electrical appliances (corrosion-free switchgear), industrial assembly, clean environments, and outdoor/marine-exposed hardware.
+- **Product Page**: https://mmengineeringworks.co.in/products
+- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7437.JPG
+
+### 3.3 Solid Precision Rivets
+- **Category**: Rivets
+- **Classification**: Premium Fastening (also showcases Extrusion Rivet and Car Brakeshoe Rivet in the product photo gallery)
+- **Description**: Cold-forged solid rivets available in Round/Dome, Pan, CSK, and Cheese head profiles, engineered and widely used for premium fastening applications.
+- **Materials**: Aluminium (`Al 1050 • 6061` noted on Home page), Mild Steel (`Gr 4.6 • Gr 8.8`), Copper (`ETP Grade Cu`), Brass (`CuZn39Pb3 / MS-58`)
+- **Dimensions**: Specific diameter and length ranges for rivets are not published on the Products page (unavailable).
+- **Plating / Finish Options**: Natural, Zinc Coated, Brass Coated (Home page also mentions Zinc & Nickel plating under infrastructure).
+- **Available Variants**: Round / Dome, Pan, CSK, Cheese head formats; photo gallery includes Copper/Brass Dome Head Rivets, Flat & Pan Head Solid Rivets, Round/Dome Head Rivets (Multi-Length), Car Brakeshoe Rivet, and Precision Dome Head Rivets (Extrusion Rivet).
+- **Applications**: Fan manufacturing (vibration-resistant assembly), electrical switchgear/busbars (Copper & Brass rivets), household appliance assemblies, and automotive brake shoes.
+- **Product Page**: https://mmengineeringworks.co.in/products
+- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7404.JPG
+
+### 3.4 Semi-Tubular Rivets
+- **Category**: Rivets
+- **Standards**: `DIN 7339 / Industrial`
+- **Description**: Hollow-ended semi-tubular rivets requiring reduced upsetting force for fast, clean, and reliable clinching in high-volume industrial fastening lines.
+- **Materials**: Mild Steel, Aluminium, Copper, Brass
+- **Dimensions**: Specific shank diameters, hole depths, and lengths are not published on the Products page (unavailable).
+- **Available Variants**: Semi-Tubular Hollow-Ended; Round / Dome, Pan, CSK head profiles; Bright Finish, Natural MS, and Short-Shank variants shown in the product showcase.
+- **Plating / Finish Options**: Natural, Zinc Coated, Brass Coated
+- **Applications**: High-volume industrial fastening lines and fan assembly.
+- **Product Page**: https://mmengineeringworks.co.in/products
+- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7420.JPG
+
+### 3.5 Published Product Showcase Photographs (`/products`)
+All product images are hosted under `https://mmengineeringworks.co.in/products/`:
+- `DEB_7404.JPG` — Copper / Brass Dome Head Rivets (Solid Rivets)
+- `DEB_7406.JPG` — Flat & Pan Head Solid Rivets (Solid Rivets)
+- `DEB_7409.JPG` — Round / Dome Head Rivets (Multi-Length) (Solid Rivets)
+- `DEB_7413.JPG` — Car Brakeshoe Rivet (Custom Rivets)
+- `DEB_7418.JPG` — Precision Dome Head Rivets (Extrusion Rivet)
+- `DEB_7420.JPG` — Semi-Tubular Rivets (Bright Finish) (Semi-Tubular)
+- `DEB_7425.JPG` — Semi-Tubular Rivets (Natural MS) (Semi-Tubular)
+- `DEB_7443.JPG` — Short-Shank Semi-Tubular Rivets (Semi-Tubular)
+- `csk.png` — CSK (Countersunk) Phillips Machine Screws (Machine Screws)
+- `image.png` — Washer Head Machine Screws (Machine Screws)
+- `DEB_7432.JPG` — Pan / Cheese Head Phillips Screws (Zinc) (Machine Screws)
+- `DEB_7434.JPG` — Phillips Round / Pan Head Screws (Yellow Zinc) (Machine Screws)
+- `DEB_7437.JPG` — Stainless Steel / Chrome Phillips Screws (SS Screws)
+- `DEB_7445.JPG` — Slotted CSK & Cheese Head Machine Screws (Machine Screws)
+
+---
+
+## 4. Materials & Grades Documented
+
+1. **Stainless Steel (`SS 304 / SS 316`, plus `410` on Products page)**: Atmospheric and marine corrosion resistance, non-galling.
+2. **Mild Steel (`Gr 4.6 • Gr 8.8`)**: Structural fastener base with dependable cold-forming characteristics. *(Contact form dropdown also lists `10.9` as a selectable metallurgical grade.)*
+3. **Aluminium (`Al 1050 • 6061`)**: Lightweight and malleable for deformation clinching without cracking; used for rivets (excluded from Industrial Screws).
+4. **Copper (`ETP Grade Cu`)**: High electrical conductivity, non-magnetic; used for switchgear, grounding busbars, and heating elements.
+5. **Brass (`CuZn39Pb3 / MS-58`)**: Low friction, non-sparking, visually aesthetic; used in terminal blocks, panel mounts, and water fittings.
+
+---
+
+## 5. Manufacturing Capabilities & Processes
+
+Documented in-house infrastructure on the Home and About Us pages:
+- **Cold Heading Bay**: High-speed 1-die 2-blow and multi-station cold heading machinery enabling cold wire head upsetting without fracture, preserving unbroken longitudinal grain flow.
+- **Thread Rolling Units**: Two-roll circular thread generators, reciprocating flat die, and automatic rotary thread rollers.
+- **Screw Driver Head Cutting**: In-house screw driver head slotting/cutting available.
+- **Surface Plating**: Zinc, Brass, and Nickel coating/plating to preserve metallic shine, prevent oxidation, and extend fastener life.
+- **Annealing & Stress Relief**: Controlled atmosphere heat treatment to maintain uniform rivet head malleability.
+- **Inspection & Tooling**: Optical shadow-graph inspection stations and optical sorting inspection reports referenced on About Us and Contact Us pages; standard tolerance stated as `±0.02 mm`.
+- **Published Output Capacity (Note on discrepancy)**: The Products page states `3000kg+ Per Month Capacity`, while the About Us page states `14.8M+ Fasteners produced monthly`. Exact machine count and per-diameter capacity are unavailable.
+
+---
+
+## 6. Quality Standards & Certifications
+
+- **ISO 9001:2015**: Listed as "ISO 9001:2015 Registered" (Header) and "ISO 9001:2015 Quality Certified" (About Us). Certificate number, accreditation body, and expiry date are not published (unavailable).
+- **Standards Compliance**: `DIN • ISO • IS Compliant` (Products page); `DIN, IS & ASTM certified` (About Us); `DIN, ISO, and ASTM` (Footer).
+- **Material Traceability**: Mill Test Certificates (`MTC 3.1` / `EN 10204 3.1` chemical & physical certification) from accredited primary rolling mills.
+- **Railways Vendor**: Listed as "Registered Supplier to Heavy Engineering & Railways" (Footer) and "Railways Vendor • Registered Supplier" (About Us). Vendor registration ID is not published (unavailable).
+
+---
+
+## 7. Industries Served & Client Verification
+
+Documented on the Home page:
+1. **Fan Manufacturing**: Machine screws (Mild Steel up to 2" long) and zinc/brass-plated solid and semi-tubular rivets.
+2. **Electrical Appliances**: Copper and Brass machine screws for conductive terminals; solid copper/brass rivets and stainless steel screws for switchgear.
+3. **Industrial Assembly**: Stainless steel and mild steel screws across Metric, Imperial, and BA sizes; solid and semi-tubular rivets.
+
+Anonymous client testimonials on the About Us page document supply to:
+- Ceiling & Exhaust Fan Manufacturing Unit (West Bengal) — 8+ years tenure
+- Electrical Equipment Fabricator (Kolkata Industrial Area) — monthly scheduled batch runs
+- Household Appliance Components (Kolkata) — 450K+ units/month
+- Industrial Hardware & Assemblies (Durgapur Steel Belt) — partner since 2012
+
+---
+
+## 8. Contact, Facilities & Enquiry Methods
+
+- **Factory & Head Office**: 82/1, Raja Ram Mohan Roy Road, (Beside 228A, Gitanjali Apartment), Kolkata - 700008, West Bengal, India
+- **Telephone**: `9433293756`
+- **WhatsApp**: `9674661021`
+- **Email**: `mmeworks10@gmail.com`
+- **Operating Hours**: Monday – Saturday, 09:00 AM – 06:30 PM IST
+- **Online RFQ / Enquiry Methods**:
+  - Dedicated RFQ & Contact page: https://mmengineeringworks.co.in/contact-us (Form MM-104; supports Bulk Order, Drawing Quote, Sample Lot, General Query, plus optional PDF/JPG/PNG drawing upload up to 5 MB).
+  - Global "Request a Quote" modal accessible from the navigation header and footer across all pages.
+  - Expected technical review response time: within 24 business hours.
+- **Plant Visits**: Client engineering and QA audits are welcomed at the Kolkata facility by contacting the Works Office.
+
+---
+
+## 9. Official Website Pages
+
+- `https://mmengineeringworks.co.in/` — Home
+- `https://mmengineeringworks.co.in/products` — Products & Sample Photographs
+- `https://mmengineeringworks.co.in/about-us` — About Us & Client Testimonials
+- `https://mmengineeringworks.co.in/contact-us` — Contact Us & Technical RFQ (Form MM-104)
+- `https://mmengineeringworks.co.in/privacy-policy` — Privacy Policy
+- *(Note: `/testimonials` redirects to `/about-us#testimonials`. `/gallery` is currently disabled in routing.)*
+
+---
+
+## 10. Frequently Asked Questions (Based Strictly on Published Content)
+
+**Q: What types of fasteners does M.M Engineering Works manufacture?**
+A: Machine screws (Mild Steel, Copper, Brass), Stainless Steel screw fasteners (SS 304 / 316 / 410), Solid Precision Rivets, and Semi-Tubular Rivets (Aluminium, Mild Steel, Copper, Brass).
+
+**Q: What screw sizes and head types are available?**
+A: Imperial (`5/32"`, `3/16"`, `1/4"` dia × up to `2"` long), Metric (`M4`, `M5`, `M6` up to `2"` long), and BA (`2BA`, `4BA`) in Phillips, Round, Pan, CSK, Cheese, and Washer head formats.
+
+**Q: Are aluminium screws available?**
+A: No. Aluminium is offered for Solid Precision Rivets and Semi-Tubular Rivets, while Industrial Screws are manufactured in Mild Steel, Copper, Brass, and Stainless Steel.
+
+**Q: What surface platings are offered?**
+A: Zinc, Brass, and Nickel plating/coating, as well as natural finish.
+
+**Q: How can I request a quote or submit engineering drawings?**
+A: Use the RFQ form on https://mmengineeringworks.co.in/contact-us or the "Request a Quote" button in the header/footer. Both support uploading an optional drawing or sample photo (PDF, JPG, or PNG, max 5 MB). You can also email `mmeworks10@gmail.com`, call `9433293756`, or message WhatsApp `9674661021`.
+
+**Q: Does M.M Engineering Works provide pilot samples and material certificates?**
+A: Yes. Before bulk dispatch, pilot samples can be formulated with EN 10204 3.1 Mill Test Certificates (MTC), dimensional shadow-graph readings, and optical sorting inspection reports.
+
+**Q: Where is the manufacturing factory located and can clients visit?**
+A: At 82/1, Raja Ram Mohan Roy Road, (Beside 228A, Gitanjali Apartment), Kolkata - 700008, West Bengal, India. Client engineering and QA audits are welcomed at the Kolkata facility.

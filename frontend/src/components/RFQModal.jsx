@@ -96,7 +96,12 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-start sm:items-center justify-center p-3 sm:p-4 bg-primary/80 backdrop-blur-sm overflow-y-auto animate-fade-in">
+    <div
+      className="fixed inset-0 z-50 flex items-start sm:items-center justify-center p-3 sm:p-4 bg-primary/80 backdrop-blur-sm overflow-y-auto animate-fade-in"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="rfq-modal-title"
+    >
       <div className="bg-surface-container-lowest rounded-xl max-w-2xl w-full p-4 sm:p-space-lg lg:p-space-xl shadow-2xl relative my-2 sm:my-8 max-h-[calc(100dvh-1rem)] sm:max-h-[calc(100dvh-2rem)] overflow-y-auto">
         <button
           onClick={resetAndClose}
@@ -111,7 +116,7 @@ export default function RFQModal({ isOpen, onClose, initialProduct = '', initial
           <span className="material-symbols-outlined text-[18px]">precision_manufacturing</span>
           <span>Instant Industrial RFQ Request</span>
         </div>
-        <h3 className="font-headline-lg text-[22px] leading-[30px] sm:text-headline-lg text-primary font-bold pr-10">
+        <h3 id="rfq-modal-title" className="font-headline-lg text-[22px] leading-[30px] sm:text-headline-lg text-primary font-bold pr-10">
           Request Quotation &amp; Technical Feasibility
         </h3>
         <p className="font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant mt-1 mb-space-md">

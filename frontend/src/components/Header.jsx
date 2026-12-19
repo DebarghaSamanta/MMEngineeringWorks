@@ -8,7 +8,6 @@ export default function Header({ onOpenRFQ }) {
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'Products', path: '/products' },
-    // { name: 'Gallery', path: '/gallery' },
     { name: 'About Us', path: '/about-us' },
     { name: 'Contact Us', path: '/contact-us' },
   ];
@@ -26,23 +25,49 @@ export default function Header({ onOpenRFQ }) {
     <header className="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest border-b border-outline-variant/30">
       {/* Top Meta Bar */}
       <div className="bg-primary text-on-primary border-b border-primary-container px-4 sm:px-margin lg:px-margin-lg">
-        <div className="max-w-[1408px] mx-auto min-h-[36px] py-1 sm:py-0 sm:h-9 flex flex-wrap items-center justify-between gap-x-3 gap-y-0.5 font-label-sm text-label-sm tracking-wider uppercase">
+        {/* Mobile Rolling Carousel / Marquee */}
+        <div className="md:hidden overflow-hidden h-9 flex items-center font-label-sm text-label-sm tracking-wider uppercase">
+          <div className="animate-marquee items-center">
+            {[0, 1].map((dup) => (
+              <div key={dup} className="flex items-center gap-6 pr-6 whitespace-nowrap shrink-0" aria-hidden={dup === 1}>
+                <span className="flex items-center gap-1">
+                  <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">location_on</span>
+                  Kolkata, West Bengal, India
+                </span>
+                <span className="text-outline-variant/40">•</span>
+                <span className="text-primary-fixed-dim">
+                  Industrial B2B Fastener Manufacturing Since 1990
+                </span>
+                <span className="text-outline-variant/40">•</span>
+                <span className="flex items-center gap-1">
+                  <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">verified</span>
+                  ISO 9001:2015 Registered
+                </span>
+                <span className="text-outline-variant/40">•</span>
+                <span className="text-primary-fixed-dim font-medium">Plant Hours: 09:00 - 18:30 IST</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Desktop Static Bar */}
+        <div className="hidden md:flex max-w-[1408px] mx-auto h-9 items-center justify-between gap-x-3 font-label-sm text-label-sm tracking-wider uppercase">
           <div className="flex items-center gap-space-md">
             <span className="flex items-center gap-space-xs">
               <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">location_on</span>
               Kolkata, West Bengal, India
             </span>
-            <span className="hidden md:inline-block text-outline-variant/40">|</span>
-            <span className="hidden md:inline-block text-primary-fixed-dim">
+            <span className="text-outline-variant/40">|</span>
+            <span className="text-primary-fixed-dim">
               Industrial B2B Fastener Manufacturing Since 1990
             </span>
           </div>
           <div className="flex items-center gap-space-lg">
-            <span className="hidden sm:flex items-center gap-space-xs font-label-sm">
+            <span className="flex items-center gap-space-xs font-label-sm">
               <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">verified</span>
               ISO 9001:2015 Registered
             </span>
-            <span className="hidden sm:inline text-primary-fixed-dim font-medium">Plant Hours: 09:00 - 18:30 IST</span>
+            <span className="text-primary-fixed-dim font-medium">Plant Hours: 09:00 - 18:30 IST</span>
           </div>
         </div>
       </div>
@@ -52,7 +77,7 @@ export default function Header({ onOpenRFQ }) {
         <div className="flex items-center gap-space-lg min-w-0">
           <Link to="/" className="flex items-center gap-2.5 sm:gap-space-md focus:outline-none min-h-[44px]">
             <img
-              alt="MM Engineering Works Logo"
+              alt="M.M Engineering Works Logo"
               className="h-8 w-auto object-contain shrink-0"
               src="/logo.png"
             />
@@ -95,9 +120,6 @@ export default function Header({ onOpenRFQ }) {
           >
             Request a Quote
           </button>
-          <div className="hidden sm:flex w-8 h-8 rounded-full bg-primary items-center justify-center shrink-0">
-            <span className="material-symbols-outlined text-on-primary text-[18px]">person</span>
-          </div>
 
           {/* Mobile Menu Button */}
           <button

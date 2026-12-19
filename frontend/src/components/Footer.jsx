@@ -7,21 +7,25 @@ export default function Footer({ onOpenRFQ }) {
         <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-12 gap-space-lg lg:gap-gutter-lg pb-10 lg:pb-space-2xl border-b border-outline-variant/30">
           {/* Col 1: Overview */}
           <div className="lg:col-span-5 flex flex-col gap-space-md">
-            <div className="flex flex-col">
-              <span className="font-headline-sm text-headline-sm text-primary font-bold uppercase tracking-tight">
-                MM Engineering Works
-              </span>
-              <span className="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider mt-0.5">
-                Metallurgical Precision Since 1990
-              </span>
+            <div className="flex items-center gap-3">
+              <img
+                src="/logo.png"
+                alt="M.M Engineering Works Logo"
+                className="h-8 w-auto object-contain shrink-0"
+              />
+              <div className="flex flex-col">
+                <span className="font-headline-sm text-headline-sm text-primary font-bold uppercase tracking-tight">
+                  M.M Engineering Works
+                </span>
+                <span className="font-label-sm text-label-sm text-secondary font-semibold uppercase tracking-wider mt-0.5">
+                  Metallurgical Precision Since 1990
+                </span>
+              </div>
             </div>
             <p className="font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant leading-relaxed">
               Premier Kolkata-based manufacturer and supplier of precision cold-forged industrial fasteners, heavy machine screws, and solid structural rivets engineered to DIN, ISO, and ASTM metallurgical specifications.
             </p>
-            <div className="flex items-center gap-space-sm font-label-sm text-label-sm text-on-surface-variant">
-              <span className="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
-              Registered Supplier to Heavy Engineering &amp; Railways
-            </div>
+
           </div>
 
           {/* Col 2: Quick Navigation */}
@@ -32,7 +36,7 @@ export default function Footer({ onOpenRFQ }) {
             <ul className="flex flex-col gap-1 sm:gap-space-xs font-body-sm text-[16px] sm:text-body-sm text-on-surface-variant">
               <li>
                 <Link to="/" className="inline-flex items-center min-h-[44px] sm:min-h-0 py-0.5 hover:text-primary transition-colors">
-                  Company Overview (Home)
+                  Company Overview
                 </Link>
               </li>
               <li>
@@ -92,7 +96,7 @@ export default function Footer({ onOpenRFQ }) {
                 <span className="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">schedule</span>
                 <span>
                   Working Hours:<br />
-                  Mon – Sat: 9:00 AM – 6:30 PM IST
+                  Mon – Sat: 9:00 AM – 6:30 PM
                 </span>
               </div>
             </div>
@@ -102,7 +106,7 @@ export default function Footer({ onOpenRFQ }) {
         {/* Bottom Strip */}
         <div className="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-center md:text-left">
           <p className="font-body-sm text-body-sm text-on-surface-variant">
-            &copy; 1990–2025 MM Engineering Works. All rights reserved. Precision Fastener Manufacturers.
+            &copy; 1990–2026 M.M Engineering Works. All rights reserved. Precision Fastener Manufacturers.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-space-md gap-y-1 font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">
             {onOpenRFQ ? (
@@ -117,6 +121,10 @@ export default function Footer({ onOpenRFQ }) {
             <span className="text-outline-variant/60">•</span>
             <Link to="/contact-us" className="inline-flex items-center min-h-[44px] sm:min-h-0 hover:text-primary transition-colors">
               Kolkata Plant Visit
+            </Link>
+            <span className="text-outline-variant/60">•</span>
+            <Link to="/privacy-policy" className="inline-flex items-center min-h-[44px] sm:min-h-0 hover:text-primary transition-colors">
+              Privacy Policy
             </Link>
             <span className="text-outline-variant/60">•</span>
             <span className="text-primary font-medium">Made in India</span>

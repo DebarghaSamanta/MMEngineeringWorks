@@ -90,7 +90,7 @@ export default function ContactPage() {
               Let's Discuss Your Requirements
             </h1>
             <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant leading-relaxed">
-              Get in touch with MM Engineering Works for enquiries about screws, rivets and industrial fastener requirements. Direct procurement interface for tier-1 supply chains, structural engineers, and equipment manufacturers.
+              Get in touch with M.M Engineering Works for enquiries about screws, rivets and industrial fastener requirements. Direct procurement interface for tier-1 supply chains, structural engineers, and equipment manufacturers.
             </p>
           </div>
         </div>
@@ -408,7 +408,7 @@ export default function ContactPage() {
                   <span>Manufacturing Factory</span>
                 </div>
                 <h3 className="font-headline-md text-headline-md text-primary font-bold tracking-tight">
-                  MM Engineering Works
+                  M.M Engineering Works
                 </h3>
                 <p className="font-body-sm text-body-sm text-on-surface-variant mt-1">
                   Precision Cold-Forging Plant • Registered Manufacturer since 1990
@@ -478,7 +478,7 @@ export default function ContactPage() {
                         Operating &amp; Shift Schedule
                       </span>
                       <span className="font-body-sm text-body-sm text-on-surface mt-0.5">
-                        Monday – Saturday: <strong>09:00 – 18:30 IST</strong>
+                        Monday – Saturday: <strong>09:00 A.M. – 06:30 P.M.</strong>
                       </span>
 
                     </div>
