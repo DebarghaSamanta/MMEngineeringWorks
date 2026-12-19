@@ -44,7 +44,7 @@ export default function Header({ onOpenRFQ }) {
                   ISO 9001:2015 Registered
                 </span>
                 <span className="text-outline-variant/40">•</span>
-                <span className="text-primary-fixed-dim font-medium">Plant Hours: 09:00 - 18:30 IST</span>
+                <span className="text-primary-fixed-dim font-medium">Plant Hours: 09:00 A.M. - 06:30 P.M. IST</span>
               </div>
             ))}
           </div>
@@ -67,7 +67,7 @@ export default function Header({ onOpenRFQ }) {
               <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">verified</span>
               ISO 9001:2015 Registered
             </span>
-            <span className="text-primary-fixed-dim font-medium">Plant Hours: 09:00 - 18:30 IST</span>
+            <span className="text-primary-fixed-dim font-medium">Plant Hours: 09:00 A.M. - 06:30 P.M. IST</span>
           </div>
         </div>
       </div>

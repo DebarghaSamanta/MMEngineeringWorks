@@ -21,7 +21,7 @@ export default function HomePage({ onOpenRFQ }) {
                   <span className="text-secondary">Engineered for Every Scale.</span>
                 </h1>
                 <p className="font-body-lg text-[16px] leading-[26px] sm:text-body-lg text-on-surface-variant max-w-2xl">
-                  From small custom lots to high-volume OEM production, M.M Engineering Works manufactures varied sizes on demand using quality-tested wires, Punjab-sourced precision dies, and supreme protective oils—backed by fast delivery across states.
+                  From small custom lots to high-volume OEM production, M.M Engineering Works manufactures varied sizes on demand using quality-tested wires, Punjab-sourced precision dies, and supreme protective oils—serving fan manufacturing, electrical appliances, industrial assembly, plastic tools, transportation, and cooking utensils industries with fast delivery across states.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-space-md pt-space-xs">
@@ -43,7 +43,7 @@ export default function HomePage({ onOpenRFQ }) {
 
             {/* Clean Hero Visual Showcase */}
             <div className="lg:col-span-5">
-              <div className="rounded-xl overflow-hidden shadow-lg border border-outline-variant/30 h-60 sm:h-80 lg:h-[400px] bg-surface-container">
+              <div className="relative h-60 sm:h-80 lg:h-[380px] rounded-xl lg:rounded-r-xl lg:rounded-l-none overflow-hidden shadow-md bg-gradient-to-br from-secondary-fixed/50 via-surface-container-low to-secondary-fixed/30 lg:[clip-path:polygon(12%_0%,100%_0%,100%_100%,0%_100%)]">
                 <img
                   className="w-full h-full object-cover"
                   alt="Precision engineered machine screws and solid rivets"
