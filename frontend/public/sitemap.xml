@@ -1,23 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://mmengineeringworks.co.in/</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/about-us</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://mmengineeringworks.co.in/about-us</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://mmengineeringworks.co.in/products</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/contact-us</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://mmengineeringworks.co.in/contact-us</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
 </urlset>
