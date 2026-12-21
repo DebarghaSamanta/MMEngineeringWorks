@@ -443,8 +443,8 @@ export default function ContactPage() {
                         Telephone &amp; Desk Exchange
                       </span>
                       <div className="flex flex-col font-body-sm text-body-sm text-on-surface mt-0.5">
-                        <span><strong>Telephone:</strong> 9433293756</span>
                         <span><strong>WhatsApp:</strong> 9674661021</span>
+                        <span><strong>Telephone:</strong> 9433293756</span>
                       </div>
 
                     </div>

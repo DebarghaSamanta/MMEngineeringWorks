@@ -40,8 +40,8 @@ export default function Header({ onOpenRFQ }) {
                 </span>
                 <span className="text-outline-variant/40">•</span>
                 <span className="flex items-center gap-1">
-                  <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">verified</span>
-                  ISO 9001:2015 Registered
+                  <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">call</span>
+                  Contact: 9674661021
                 </span>
                 <span className="text-outline-variant/40">•</span>
                 <span className="text-primary-fixed-dim font-medium">Plant Hours: 09:00 A.M. - 06:30 P.M. IST</span>
@@ -63,26 +63,22 @@ export default function Header({ onOpenRFQ }) {
             </span>
           </div>
           <div className="flex items-center gap-space-lg">
-            <span className="flex items-center gap-space-xs font-label-sm">
-              <span className="material-symbols-outlined text-[14px] text-secondary-fixed-dim">verified</span>
-              ISO 9001:2015 Registered
-            </span>
             <span className="text-primary-fixed-dim font-medium">Plant Hours: 09:00 A.M. - 06:30 P.M. IST</span>
           </div>
         </div>
       </div>
 
       {/* Main Navigation Bar */}
-      <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg h-20 flex items-center justify-between gap-2">
-        <div className="flex items-center gap-space-lg min-w-0">
-          <Link to="/" className="flex items-center gap-2.5 sm:gap-space-md focus:outline-none min-h-[44px]">
+      <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg min-h-[72px] py-2 sm:py-0 sm:h-20 flex items-center justify-between gap-2">
+        <div className="flex items-center gap-space-lg min-w-0 flex-1 lg:flex-initial">
+          <Link to="/" className="flex items-center gap-2 sm:gap-space-md focus:outline-none min-h-[44px] min-w-0">
             <img
               alt="M.M Engineering Works Logo"
-              className="h-8 w-auto object-contain shrink-0"
+              className="h-6 sm:h-8 w-auto object-contain shrink-0"
               src="/logo.png"
             />
             <div className="flex flex-col min-w-0">
-              <span className="font-headline-sm text-[14px] sm:text-headline-sm text-primary tracking-tight font-bold uppercase leading-none truncate">
+              <span className="font-headline-sm text-[16px] sm:text-[20px] lg:text-[22px] text-primary tracking-tight font-extrabold uppercase leading-tight bg-secondary-fixed/70 sm:bg-transparent px-1.5 py-0.5 sm:p-0 rounded">
                 M.M Engineering Works
               </span>
               <span className="font-label-sm text-label-sm text-secondary tracking-widest uppercase font-semibold mt-0.5">

@@ -8,7 +8,7 @@
 
 - **Official Company Name**: M.M Engineering Works
 - **Establishment Year**: 1990 (35+ years of continuous operation)
-- **Business Category**: Industrial B2B Fastener Manufacturer (Direct OEM Supplier; screws and rivets)
+- **Business Category**: Industrial B2B Fastener Manufacturer (Direct OEM Supplier; screws and rivets) in Kolkata.
 - **Registered Location & Manufacturing Factory**:
   82/1, Raja Ram Mohan Roy Road, (Beside 228A, Gitanjali Apartment), Kolkata - 700008, West Bengal, India
   *(Note: The Homepage final CTA also references "Howrah and Kolkata engineering sales desk", while the About Us, Contact Us, Footer, and Privacy Policy pages specify the Kolkata address above.)*
@@ -32,7 +32,7 @@ Today, M.M Engineering Works operates as a direct Tier-1 manufacturer supplying 
 - **Category**: Screws
 - **Standards / Thread Systems**: Imperial, Metric, and BA
 - **Description**: Precision cold-headed machine screws manufactured in Phillips, Round, Pan, CSK, Cheese, and Washer head formats across Imperial, Metric, and BA thread standards.
-- **Materials**: Mild Steel, Copper, Brass *(Note: Aluminium is explicitly excluded from Industrial Screws on the site.)*
+- **Materials**: Mild Steel, Copper, Brass , Stainless Steel
 - **Dimensions & Sizes**:
   - Imperial: `5/32"`, `3/16"`, `1/4"` diameter × up to `2"` long
   - Metric: `M4`, `M5`, `M6` (up to `2"` long)
@@ -126,7 +126,7 @@ Documented in-house infrastructure on the Home and About Us pages:
 
 ## 6. Quality Standards & Certifications
 
-- **ISO 9001:2015**: Listed as "ISO 9001:2015 Registered" (Header) and "ISO 9001:2015 Quality Certified" (About Us). Certificate number, accreditation body, and expiry date are not published (unavailable).
+- **ISO 9001:2015**: Listed as "ISO 9001:2015 Quality Certified" (About Us). Certificate number, accreditation body, and expiry date are not published (unavailable).
 - **Standards Compliance**: `DIN • ISO • IS Compliant` (Products page); `DIN, IS & ASTM certified` (About Us); `DIN, ISO, and ASTM` (Footer).
 - **Material Traceability**: Mill Test Certificates (`MTC 3.1` / `EN 10204 3.1` chemical & physical certification) from accredited primary rolling mills.
 - **Railways Vendor**: Listed as "Registered Supplier to Heavy Engineering & Railways" (Footer) and "Railways Vendor • Registered Supplier" (About Us). Vendor registration ID is not published (unavailable).
