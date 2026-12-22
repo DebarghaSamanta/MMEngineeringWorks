@@ -47,7 +47,7 @@ export default function HomePage({ onOpenRFQ }) {
                 <img
                   className="w-full h-full object-cover"
                   alt="Precision engineered machine screws and solid rivets"
-                  src="/products/DEB_7437.JPG"
+                  src="/products/DEB_7437.webp"
                 />
               </div>
             </div>
@@ -150,7 +150,7 @@ export default function HomePage({ onOpenRFQ }) {
                   <img
                     className="w-full h-full object-cover"
                     alt="Precision industrial machine screws in stainless steel and brass"
-                    src="/products/DEB_7434.JPG"
+                    src="/products/DEB_7434.webp"
                   />
                 </div>
 
@@ -206,7 +206,7 @@ export default function HomePage({ onOpenRFQ }) {
                   <img
                     className="w-full h-full object-cover"
                     alt="Solid and semi-tubular rivets"
-                    src="/products/DEB_7404.JPG"
+                    src="/products/DEB_7404.webp"
                   />
                 </div>
 

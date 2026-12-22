@@ -10,14 +10,14 @@ const ROUTE_META = {
     description:
       'Kolkata-based B2B manufacturer of precision cold-headed machine screws, stainless steel fasteners, solid rivets, and semi-tubular rivets in MS, SS, Aluminium, Copper, and Brass since 1990.',
     canonical: `${SITE_URL}/`,
-    image: `${SITE_URL}/products/DEB_7437.JPG`,
+    image: `${SITE_URL}/products/DEB_7437.webp`,
   },
   '/products': {
     title: 'Products | Machine Screws, SS Fasteners & Rivets - M.M Engineering Works',
     description:
       'Explore cold-forged Machine Screws (Imperial, Metric, BA), Stainless Steel Screw Fasteners (SS 304/316/410), Solid Precision Rivets, and Semi-Tubular Rivets manufactured in Kolkata.',
     canonical: `${SITE_URL}/products`,
-    image: `${SITE_URL}/products/DEB_7434.JPG`,
+    image: `${SITE_URL}/products/DEB_7434.webp`,
     breadcrumbName: 'Products',
   },
   '/about-us': {
@@ -61,7 +61,7 @@ const PRODUCTS_SCHEMA = {
         description:
           'Precision cold-headed machine screws manufactured in Phillips, Round, Pan, CSK, Cheese, and Washer head formats across Imperial (5/32", 3/16", 1/4" dia up to 2" long), Metric (M4, M5, M6 up to 2" long), and BA (2BA, 4BA) thread standards.',
         material: ['Mild Steel', 'Copper', 'Brass'],
-        image: `${SITE_URL}/products/DEB_7434.JPG`,
+        image: `${SITE_URL}/products/DEB_7434.webp`,
         url: `${SITE_URL}/products`,
         manufacturer: { '@id': ORG_ID },
       },
@@ -76,7 +76,7 @@ const PRODUCTS_SCHEMA = {
         description:
           'Corrosion-resistant stainless steel screw fasteners (SS 304 / 316 / 410) in Phillips, Round, Pan, CSK, Cheese, and Washer head formats across Metric, Imperial, and BA sizes.',
         material: ['Stainless Steel (SS 304 / 316 / 410)'],
-        image: `${SITE_URL}/products/DEB_7437.JPG`,
+        image: `${SITE_URL}/products/DEB_7437.webp`,
         url: `${SITE_URL}/products`,
         manufacturer: { '@id': ORG_ID },
       },
@@ -91,7 +91,7 @@ const PRODUCTS_SCHEMA = {
         description:
           'Cold-forged solid rivets available in Round/Dome, Pan, CSK, and Cheese head profiles in Natural, Zinc, and Brass coated finishes for premium fastening applications.',
         material: ['Aluminium', 'Mild Steel', 'Copper', 'Brass'],
-        image: `${SITE_URL}/products/DEB_7404.JPG`,
+        image: `${SITE_URL}/products/DEB_7404.webp`,
         url: `${SITE_URL}/products`,
         manufacturer: { '@id': ORG_ID },
       },
@@ -106,7 +106,7 @@ const PRODUCTS_SCHEMA = {
         description:
           'Hollow-ended semi-tubular rivets (DIN 7339 / Industrial) in Round/Dome, Pan, and CSK head profiles requiring reduced upsetting force for high-volume industrial fastening lines.',
         material: ['Mild Steel', 'Aluminium', 'Copper', 'Brass'],
-        image: `${SITE_URL}/products/DEB_7420.JPG`,
+        image: `${SITE_URL}/products/DEB_7420.webp`,
         url: `${SITE_URL}/products`,
         manufacturer: { '@id': ORG_ID },
       },
@@ -140,7 +140,8 @@ export default function PageMeta() {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const meta = ROUTE_META[pathname] || ROUTE_META['/'];
+    const normalizedPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
+    const meta = ROUTE_META[normalizedPath] || ROUTE_META['/'];
 
     document.title = meta.title;
     upsertMeta('meta[name="description"]', { name: 'description', content: meta.description });

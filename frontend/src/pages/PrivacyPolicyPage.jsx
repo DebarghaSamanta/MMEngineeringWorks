@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom';
+import PageCanonical from '../components/PageCanonical';
 
 export default function PrivacyPolicyPage() {
   return (
     <div className="flex flex-col w-full">
+      <PageCanonical path="/privacy-policy" />
       {/* Header */}
       <section className="w-full bg-surface-container-low py-8 sm:py-space-xl">
         <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">

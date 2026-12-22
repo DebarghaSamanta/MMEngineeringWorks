@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import PageCanonical from '../components/PageCanonical';
 
 const makeHeadSvg = (headPath) =>
   `data:image/svg+xml;utf8,${encodeURIComponent(
@@ -102,7 +103,7 @@ const productsData = [
     alloy: 'Alloy: Mild Steel • Copper • Brass',
     description:
       'Precision cold-headed machine screws manufactured in Phillips, Round, Pan, CSK, Cheese, and Washer head formats across Imperial, Metric, and BA thread standards.',
-    image: '/products/DEB_7434.JPG',
+    image: '/products/DEB_7434.webp',
     materialName: 'Mild Steel',
     specs: [
       { label: 'Head Formats:', value: 'Phillips, Round, Pan, CSK, Cheese, Washer Head' },
@@ -121,7 +122,7 @@ const productsData = [
     alloy: 'Alloy: Stainless Steel Grade Fasteners',
     description:
       'Corrosion-resistant stainless steel screw fasteners engineered for high durability, clean surface finish, and dependable performance across industrial and outdoor assemblies.',
-    image: '/products/DEB_7437.JPG',
+    image: '/products/DEB_7437.webp',
     materialName: 'Stainless Steel',
     specs: [
       { label: 'Head Formats:', value: 'Phillips, Round, Pan, CSK, Cheese, Washer Head' },
@@ -140,7 +141,7 @@ const productsData = [
     alloy: 'Alloy: Aluminium • Mild Steel • Copper • Brass',
     description:
       'Cold-forged solid rivets available in Round/Dome, Pan, CSK, and Cheese head profiles, engineered and widely used for premium fastening applications.',
-    image: '/products/DEB_7404.JPG',
+    image: '/products/DEB_7404.webp',
     materialName: 'Aluminium',
     specs: [
       { label: 'Head Formats:', value: 'Round / Dome, Pan, CSK, Cheese' },
@@ -159,7 +160,7 @@ const productsData = [
     alloy: 'Alloy: Mild Steel • Aluminium • Copper • Brass',
     description:
       'Hollow-ended semi-tubular rivets requiring reduced upsetting force for fast, clean, and reliable clinching in high-volume industrial fastening lines.',
-    image: '/products/DEB_7420.JPG',
+    image: '/products/DEB_7420.webp',
     materialName: 'Mild Steel',
     specs: [
       { label: 'Rivet Format:', value: 'Semi-Tubular Hollow-Ended' },
@@ -172,75 +173,75 @@ const productsData = [
 
 const productGalleryImages = [
   {
-    src: '/products/DEB_7404.JPG',
+    src: '/products/DEB_7404.webp',
     title: 'Copper / Brass Dome Head Rivets',
     tag: 'Solid Rivets',
   },
   {
-    src: '/products/DEB_7406.JPG',
+    src: '/products/DEB_7406.webp',
     title: 'Flat & Pan Head Solid Rivets',
     tag: 'Solid Rivets',
   },
   {
-    src: '/products/DEB_7409.JPG',
+    src: '/products/DEB_7409.webp',
     title: 'Round / Dome Head Rivets (Multi-Length)',
     tag: 'Solid Rivets',
     contain: true,
   },
   {
-    src: '/products/DEB_7413.JPG',
+    src: '/products/DEB_7413.webp',
     title: 'Car Brakeshoe Rivet',
     tag: 'Custom Rivets',
   },
   {
-    src: '/products/DEB_7418.JPG',
+    src: '/products/DEB_7418.webp',
     title: 'Precision Dome Head Rivets',
     tag: 'Extrusion Rivet',
   },
   {
-    src: '/products/DEB_7420.JPG',
+    src: '/products/DEB_7420.webp',
     title: 'Semi-Tubular Rivets (Bright Finish)',
     tag: 'Semi-Tubular',
   },
   {
-    src: '/products/DEB_7425.JPG',
+    src: '/products/DEB_7425.webp',
     title: 'Semi-Tubular Rivets (Natural MS)',
     tag: 'Semi-Tubular',
   },
   {
-    src: '/products/DEB_7443.JPG',
+    src: '/products/DEB_7443.webp',
     title: 'Short-Shank Semi-Tubular Rivets',
     tag: 'Semi-Tubular',
   },
   {
-    src: '/products/csk.png',
+    src: '/products/csk.webp',
     title: 'CSK (Countersunk) Phillips Machine Screws',
     tag: 'Machine Screws',
     contain: true,
   },
   {
-    src: '/products/image.png',
+    src: '/products/image.webp',
     title: 'Washer Head Machine Screws',
     tag: 'Machine Screws',
     contain: true,
   },
   {
-    src: '/products/DEB_7432.JPG',
+    src: '/products/DEB_7432.webp',
     title: 'Pan / Cheese Head Phillips Screws (Zinc)',
     tag: 'Machine Screws',
   },
   {
-    src: '/products/DEB_7434.JPG',
+    src: '/products/DEB_7434.webp',
     title: 'Phillips Round / Pan Head Screws (Yellow Zinc)',
     tag: 'Machine Screws',
   },
   {
-    src: '/products/DEB_7437.JPG',
+    src: '/products/DEB_7437.webp',
     title: 'Stainless Steel / Chrome Phillips Screws',
     tag: 'SS Screws',
   },
   {
-    src: '/products/DEB_7445.JPG',
+    src: '/products/DEB_7445.webp',
     title: 'Slotted CSK & Cheese Head Machine Screws',
     tag: 'Machine Screws',
     contain: true,
@@ -250,6 +251,7 @@ const productGalleryImages = [
 export default function ProductsPage({ onOpenRFQ }) {
   return (
     <div className="flex flex-col w-full">
+      <PageCanonical path="/products" />
       {/* Top Technical Breadcrumbs & Section Title */}
       <section className="w-full bg-surface-container-low py-8 sm:py-space-xl">
         <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">

@@ -41,7 +41,7 @@ Today, M.M Engineering Works operates as a direct Tier-1 manufacturer supplying 
 - **Technical Specifications**: Tensile strength, exact thread pitch tolerances beyond the general `±0.02 mm` standard, and minimum order quantity (MOQ) are not individually specified on this product card (unavailable).
 - **Applications**: Fan manufacturing, electrical appliance conductive terminals (Copper/Brass), and general industrial assembly.
 - **Product Page**: https://mmengineeringworks.co.in/products
-- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7434.JPG
+- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7434.webp
 
 ### 3.2 Stainless Steel Screw Fasteners
 - **Category**: Screws
@@ -56,7 +56,7 @@ Today, M.M Engineering Works operates as a direct Tier-1 manufacturer supplying 
 - **Key Property**: High corrosion and rust resistance; non-galling for clean environments and chemical hardware (Home page notes SS 304 / SS 316).
 - **Applications**: Electrical appliances (corrosion-free switchgear), industrial assembly, clean environments, and outdoor/marine-exposed hardware.
 - **Product Page**: https://mmengineeringworks.co.in/products
-- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7437.JPG
+- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7437.webp
 
 ### 3.3 Solid Precision Rivets
 - **Category**: Rivets
@@ -68,7 +68,7 @@ Today, M.M Engineering Works operates as a direct Tier-1 manufacturer supplying 
 - **Available Variants**: Round / Dome, Pan, CSK, Cheese head formats; photo gallery includes Copper/Brass Dome Head Rivets, Flat & Pan Head Solid Rivets, Round/Dome Head Rivets (Multi-Length), Car Brakeshoe Rivet, and Precision Dome Head Rivets (Extrusion Rivet).
 - **Applications**: Fan manufacturing (vibration-resistant assembly), electrical switchgear/busbars (Copper & Brass rivets), household appliance assemblies, and automotive brake shoes.
 - **Product Page**: https://mmengineeringworks.co.in/products
-- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7404.JPG
+- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7404.webp
 
 ### 3.4 Semi-Tubular Rivets
 - **Category**: Rivets
@@ -80,24 +80,24 @@ Today, M.M Engineering Works operates as a direct Tier-1 manufacturer supplying 
 - **Plating / Finish Options**: Natural, Zinc Coated, Brass Coated
 - **Applications**: High-volume industrial fastening lines and fan assembly.
 - **Product Page**: https://mmengineeringworks.co.in/products
-- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7420.JPG
+- **Primary Image**: https://mmengineeringworks.co.in/products/DEB_7420.webp
 
 ### 3.5 Published Product Showcase Photographs (`/products`)
 All product images are hosted under `https://mmengineeringworks.co.in/products/`:
-- `DEB_7404.JPG` — Copper / Brass Dome Head Rivets (Solid Rivets)
-- `DEB_7406.JPG` — Flat & Pan Head Solid Rivets (Solid Rivets)
-- `DEB_7409.JPG` — Round / Dome Head Rivets (Multi-Length) (Solid Rivets)
-- `DEB_7413.JPG` — Car Brakeshoe Rivet (Custom Rivets)
-- `DEB_7418.JPG` — Precision Dome Head Rivets (Extrusion Rivet)
-- `DEB_7420.JPG` — Semi-Tubular Rivets (Bright Finish) (Semi-Tubular)
-- `DEB_7425.JPG` — Semi-Tubular Rivets (Natural MS) (Semi-Tubular)
-- `DEB_7443.JPG` — Short-Shank Semi-Tubular Rivets (Semi-Tubular)
-- `csk.png` — CSK (Countersunk) Phillips Machine Screws (Machine Screws)
-- `image.png` — Washer Head Machine Screws (Machine Screws)
-- `DEB_7432.JPG` — Pan / Cheese Head Phillips Screws (Zinc) (Machine Screws)
-- `DEB_7434.JPG` — Phillips Round / Pan Head Screws (Yellow Zinc) (Machine Screws)
-- `DEB_7437.JPG` — Stainless Steel / Chrome Phillips Screws (SS Screws)
-- `DEB_7445.JPG` — Slotted CSK & Cheese Head Machine Screws (Machine Screws)
+- `DEB_7404.webp` — Copper / Brass Dome Head Rivets (Solid Rivets)
+- `DEB_7406.webp` — Flat & Pan Head Solid Rivets (Solid Rivets)
+- `DEB_7409.webp` — Round / Dome Head Rivets (Multi-Length) (Solid Rivets)
+- `DEB_7413.webp` — Car Brakeshoe Rivet (Custom Rivets)
+- `DEB_7418.webp` — Precision Dome Head Rivets (Extrusion Rivet)
+- `DEB_7420.webp` — Semi-Tubular Rivets (Bright Finish) (Semi-Tubular)
+- `DEB_7425.webp` — Semi-Tubular Rivets (Natural MS) (Semi-Tubular)
+- `DEB_7443.webp` — Short-Shank Semi-Tubular Rivets (Semi-Tubular)
+- `csk.webp` — CSK (Countersunk) Phillips Machine Screws (Machine Screws)
+- `image.webp` — Washer Head Machine Screws (Machine Screws)
+- `DEB_7432.webp` — Pan / Cheese Head Phillips Screws (Zinc) (Machine Screws)
+- `DEB_7434.webp` — Phillips Round / Pan Head Screws (Yellow Zinc) (Machine Screws)
+- `DEB_7437.webp` — Stainless Steel / Chrome Phillips Screws (SS Screws)
+- `DEB_7445.webp` — Slotted CSK & Cheese Head Machine Screws (Machine Screws)
 
 ---
 

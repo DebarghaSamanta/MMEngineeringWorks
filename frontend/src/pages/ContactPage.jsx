@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { validateRFQFields } from '../utils/rfqValidation';
 import { submitEnquiry, validateDrawingFile } from '../lib/submitEnquiry';
+import PageCanonical from '../components/PageCanonical';
 
 export default function ContactPage() {
   const [enquiryType, setEnquiryType] = useState('bulk');
@@ -78,6 +79,7 @@ export default function ContactPage() {
 
   return (
     <div className="flex flex-col w-full">
+      <PageCanonical path="/contact-us" />
       {/* Top Metallurgical Breadcrumb & Context Header */}
       <section className="w-full bg-surface-container-low py-8 sm:py-space-xl">
         <div className="max-w-[1408px] mx-auto px-4 sm:px-margin lg:px-margin-lg">
